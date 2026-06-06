@@ -1,0 +1,1319 @@
+# llm-wiki ingestion ledger. One row per ingested X bookmark. Key = tweet id (stable, ASCII).
+# To find NEW bookmarks: extract id: from each x-bookmarks/*.md, diff against column 1 here.
+id	date	ingested_on	filename
+1686075055027994640	2023-07-31	2026-06-06	2023-07-31-Benjamin Warner-I've written up my study group lectures.md
+1725553780878647482	2023-11-17	2026-06-06	2023-11-17-Andrej Karpathy-Very interesting idea. I tried a custom.md
+1762338580532261038	2024-02-27	2026-06-06	2024-02-27-Riti Kumari-If you have interviews coming soon and n.md
+1762472665699213471	2024-02-27	2026-06-06	2024-02-27-Patrick Loeber-Inspired by this tweet, I built my own l.md
+1763968326634553732	2024-03-02	2026-06-06	2024-03-02-Harry Coultas Blum-Speaker diarization with synthetic data.md
+1765429883096695001	2024-03-06	2026-06-06	2024-03-06-pagliacci the hated 🌝-httpst.coWPCpS8YvRn.md
+1766833713499836752	2024-03-10	2026-06-06	2024-03-10-Chief AI Officer-How are AI Startups raising millions.md
+1766843136507060279	2024-03-10	2026-06-06	2024-03-10-Reads with Ravi-“A good book gets better at the second r.md
+1766850258477482333	2024-03-10	2026-06-06	2024-03-10-Moritz Kremb-Anthropic (Claude) has a really neat too.md
+1766869574316679593	2024-03-10	2026-06-06	2024-03-10-Matt Shumer-Here’s a Claude 3 prompt that helps you.md
+1768315957972234303	2024-03-14	2026-06-06	2024-03-14-John Rush-These 31 entrepreneurs teach Founders fo.md
+1770035077491118366	2024-03-19	2026-06-06	2024-03-19-merve-I never share conference recordings, but.md
+1774371009862205685	2024-03-31	2026-06-06	2024-03-31-Victor M-🤩 Must read Mamba explained.md
+1774451679821287550	2024-03-31	2026-06-06	2024-03-31-Leonie-Despite being almost a year old, this bl.md
+1774543586022801888	2024-04-01	2026-06-06	2024-04-01-Suzana Ilić-This looks phenomenal!.md
+1775139142948552748	2024-04-02	2026-06-06	2024-04-02-Gustavo Cid-I used to beg LLMs for structured output.md
+1776232128260292946	2024-04-05	2026-06-06	2024-04-05-Victor M-Super fun and simple app to generate syn.md
+1782151860641493495	2024-04-22	2026-06-06	2024-04-22-Rohan Paul-Brilliant idea in this paper - LongEmbe.md
+1782257104293933510	2024-04-22	2026-06-06	2024-04-22-Jarek Wilkiewicz-If you're looking to learn about how Tra.md
+1782754708626526358	2024-04-23	2026-06-06	2024-04-23-IVAN ILIN-I've been researching Agents for the pas.md
+1783559703567446431	2024-04-25	2026-06-06	2024-04-25-Zain-Can we finetune our LLM and retriever to.md
+1783665403249799186	2024-04-26	2026-06-06	2024-04-26-Daniel San-If you're working with LLM, it's mandato.md
+1785135649386881167	2024-04-30	2026-06-06	2024-04-30-anton-This is actually a great pipeline and no.md
+1787861946173186062	2024-05-07	2026-06-06	2024-05-07-keshav-til, Ilya sutskever gave john carmack th.md
+1794190809262354800	2024-05-25	2026-06-06	2024-05-25-adammaj-Here's the full repository of my effort,.md
+1796922035462914267	2024-06-01	2026-06-06	2024-06-01-Chris Lovejoy, MD-What We've Learned From A Year of Build.md
+1797027686910492889	2024-06-02	2026-06-06	2024-06-02-Ivan Fioravanti ᯅ-GenAI is a total complete game changer!.md
+1798035632926929356	2024-06-04	2026-06-06	2024-06-04-An-Chieh Cheng-🌟Introducing 🤖SpatialRGPT Grounded S.md
+1798353336145674483	2024-06-05	2026-06-06	2024-06-05-Hamel Husain-..md
+1799342281688011078	2024-06-08	2026-06-06	2024-06-08-Madza-8 GitHub Repositories Every Developer Sh.md
+1799342338688589885	2024-06-08	2026-06-06	2024-06-08-Madza-1. awesome-roadmaps.md
+1799689613969441277	2024-06-09	2026-06-06	2024-06-09-Parishi-httpsleetcode.comdiscussinterview-q.md
+1801340351447203917	2024-06-14	2026-06-06	2024-06-14-Sophia Yang, Ph.D.-Great paper summarizing the prompt techn.md
+1802106197782438019	2024-06-16	2026-06-06	2024-06-16-Hamel Husain-This talk by.md
+1803148842524881006	2024-06-19	2026-06-06	2024-06-19-François Chollet-This a great video if you need a primer.md
+1804771379947942242	2024-06-23	2026-06-06	2024-06-23-Leonie-Here’s a list of my favorite blogs to st.md
+1805246871914307665	2024-06-24	2026-06-06	2024-06-24-Avi Kumar Talaviya-Introducing Maxim - An enterprise ready.md
+1805756434824806499	2024-06-26	2026-06-06	2024-06-26-Jack Morris-recently read one of the most interestin.md
+1805980587754234218	2024-06-26	2026-06-06	2024-06-26-Maxim AI-Since Anthropic released Claude 3.5, the.md
+1806046887721542060	2024-06-27	2026-06-06	2024-06-27-Antonio Sarosi-We are so back 😈.md
+1807278605501874467	2024-06-30	2026-06-06	2024-06-30-Tulsi Soni-The best websites to read andor downloa.md
+1807611879499747768	2024-07-01	2026-06-06	2024-07-01-Elon Musk-Some audiobook recommendations.md
+1808878195216617603	2024-07-04	2026-06-06	2024-07-04-Ruben Hassid-I manage my employee's Linkedin..md
+1817935895246635362	2024-07-29	2026-06-06	2024-07-29-Hamel Husain-If you remember our Applied LLMs course,.md
+1819003686011449788	2024-08-01	2026-06-06	2024-08-01-Black Forest Labs-We are excited to announce the launch of.md
+1819005621334937637	2024-08-01	2026-06-06	2024-08-01-Burkay Gur-Congrats on the launch frens!.md
+1825865379933204532	2024-08-20	2026-06-06	2024-08-20-Santiago-There are 42,700 self-appointed AI Engi.md
+1838583138559365163	2024-09-24	2026-06-06	2024-09-24-Elliot Arledge-httpst.coYRG9wYvvdD.md
+1840000279858598183	2024-09-28	2026-06-06	2024-09-28-Natia Kurdadze-If you want to know, how I grew my audie.md
+1840028869195112534	2024-09-28	2026-06-06	2024-09-28-Adithya S K-Vision-based(Colapli) RAG is becoming po.md
+1840079498932338874	2024-09-28	2026-06-06	2024-09-28-Natia Kurdadze-How I'd promote my startup, if I had 0 f.md
+1845107517678027199	2024-10-12	2026-06-06	2024-10-12-Saurabh Kumar-Linear Algebra by Prof Gilbert Strang.md
+1845117211104641060	2024-10-12	2026-06-06	2024-10-12-Garry Tan-One of the craziest O1 YC hackathon entr.md
+1845138651954532666	2024-10-12	2026-06-06	2024-10-12-ℏεsam-here is my list of all the essentials of.md
+1845189691286671479	2024-10-13	2026-06-06	2024-10-13-Vivek Aithal-This was us haha. @ppsreejith_ @arpit_ta.md
+1854188289340694946	2024-11-06	2026-06-06	2024-11-06-Natia Kurdadze-If you are a startup founder and want to.md
+1855960964446802070	2024-11-11	2026-06-06	2024-11-11-Jean de Dieu Nyandwi-Applied Machine Learning - Cornell CS578.md
+1856013303169847470	2024-11-11	2026-06-06	2024-11-11-jack friks-1 hours a day spent marketing my app (ma.md
+1857126049357914266	2024-11-14	2026-06-06	2024-11-14-Andrej Karpathy-I'm not sure that enough people subscrib.md
+1857820493593588163	2024-11-16	2026-06-06	2024-11-16-Natia Kurdadze-1. Exploding Topics.md
+1858586328658833472	2024-11-19	2026-06-06	2024-11-19-apoorv-sqlite from scratch in C.md
+1859987851829792992	2024-11-22	2026-06-06	2024-11-22-Arnav Gupta-Often people ask me for cracked github.md
+1860307159520805083	2024-11-23	2026-06-06	2024-11-23-himanshu-by far the most comprehensive course on.md
+1860573269486653613	2024-11-24	2026-06-06	2024-11-24-Mervin Praison-🎯 Fine-tuning Llama 3.2 Vision Model fo.md
+1862348655124259187	2024-11-29	2026-06-06	2024-11-29-Victor-My Deep learning question paper from IIS.md
+1862456863650169263	2024-11-29	2026-06-06	2024-11-29-Victor-While preparing for my Mtech AI exam at.md
+1862473960908366329	2024-11-29	2026-06-06	2024-11-29-Victor-These were the coding assignments for AI.md
+1862481012061872526	2024-11-29	2026-06-06	2024-11-29-Antaripa Saha-not sure if all of them will be in your.md
+1864635865915376078	2024-12-05	2026-06-06	2024-12-05-Solomon Kashani-@daddynohara I wrote a book about this h.md
+1865033961283723339	2024-12-06	2026-06-06	2024-12-06-Sumanth-5 GitHub repositories that will give you.md
+1865820718279328062	2024-12-08	2026-06-06	2024-12-08-Mridul-If you're a freelancer, don't use Fiverr.md
+1865839519490289803	2024-12-09	2026-06-06	2024-12-09-martian-i'm going to spend tomorrow sorting out.md
+1866840692359668206	2024-12-11	2026-06-06	2024-12-11-Lufa-I made a website to find the best .1% of.md
+1866869308904837385	2024-12-11	2026-06-06	2024-12-11-martian-after spending many hours, it's finally.md
+1867487894656758019	2024-12-13	2026-06-06	2024-12-13-neural nets.-The best NPTEL Lectures I could find (wi.md
+1867658809449361844	2024-12-14	2026-06-06	2024-12-14-apoorv-proximal policy optimisation in plain en.md
+1867778733601652740	2024-12-14	2026-06-06	2024-12-14-Bhanu Prakash-@AravSrinivas httpst.co1xJHhlSLcc.md
+1868649779263426672	2024-12-16	2026-06-06	2024-12-16-neural nets.-Best Foreign College Lectures for CS.md
+1868966498284220761	2024-12-17	2026-06-06	2024-12-17-Bo-My favourite 7 @JinaAI_ tech blogs of 20.md
+1869609428967960721	2024-12-19	2026-06-06	2024-12-19-Gabriele Berton-Libraries and tools that every deep lear.md
+1870465839285289262	2024-12-21	2026-06-06	2024-12-21-Shivam Bhadani-Hi everyone,.md
+1876347521037189285	2025-01-07	2026-06-06	2025-01-07-Tommy Falkowski-I don't know why I didn't do this sooner.md
+1879558052871078302	2025-01-15	2026-06-06	2025-01-15-Sean Welleck-Excited to teach Advanced NLP at CMU thi.md
+1879920112226185238	2025-01-16	2026-06-06	2025-01-16-Ishaan-lemme ask a few cool ds questions.md
+1883057569436143848	2025-01-25	2026-06-06	2025-01-25-Swaroop Mishra-Everyone should learn AI..md
+1885313391142515106	2025-01-31	2026-06-06	2025-01-31-Skai.-Math is the language of the universe, sh.md
+1885378016886583784	2025-01-31	2026-06-06	2025-01-31-elvis-Stanford CS234 Reinforcement Learning.md
+1888821138597327219	2025-02-10	2026-06-06	2025-02-10-FELIX-STOP thinking you need U.S., Canadian, A.md
+1890801647363776566	2025-02-15	2026-06-06	2025-02-15-Tommy Falkowski-@francoisfleuret It's fairly easy to int.md
+1893014080895754652	2025-02-22	2026-06-06	2025-02-22-himanshu-chat this is an incredible piece on how.md
+1893723848857588094	2025-02-23	2026-06-06	2025-02-23-himanshu-@cneuralnetwork carrying two pages of re.md
+1894075973202825353	2025-02-24	2026-06-06	2025-02-24-Mimansa Jaiswal-You can read more about the process here.md
+1896933789881839750	2025-03-04	2026-06-06	2025-03-04-Ben Lang-For any pre-seed founders exploring acce.md
+1897574637053349959	2025-03-06	2026-06-06	2025-03-06-Abhinav Upadhyay-Everyone recommends reading research pap.md
+1898020814576066585	2025-03-07	2026-06-06	2025-03-07-Bilawal Sidhu-New 42 min deep dive Using Claude, Gemi.md
+1898659712427610606	2025-03-09	2026-06-06	2025-03-09-Abheesht Sharma-I’ll be mentoring for a Keras project fo.md
+1899051811740504192	2025-03-10	2026-06-06	2025-03-10-Jason Zhou-You can build a MCP business.md
+1899401423281910094	2025-03-11	2026-06-06	2025-03-11-thomy-I saw a lot of people paying $20month f.md
+1900448802534023308	2025-03-14	2026-06-06	2025-03-14-Raj Dabre-If you are new to deep learning and are.md
+1900660388758179939	2025-03-15	2026-06-06	2025-03-15-Roy Carrilho-Found Let's Build a Simple Database! A n.md
+1900669910948147540	2025-03-15	2026-06-06	2025-03-15-Hayden Kress-S-tier podcast stack.md
+1900942356377202762	2025-03-15	2026-06-06	2025-03-15-Han-uv still has a bunch of issues..md
+1901124155136970831	2025-03-16	2026-06-06	2025-03-16-giyu_codes-How I Upscaled myself with AI.md
+1901627398270960058	2025-03-17	2026-06-06	2025-03-17-Starter Story-She built a $100Kyear AI app (while wor.md
+1902296464455512074	2025-03-19	2026-06-06	2025-03-19-Vivek Galatage-What an amazing course - Introduction to.md
+1902645323631108125	2025-03-20	2026-06-06	2025-03-20-banteg-you know you can rely on me for python a.md
+1903738885122977852	2025-03-23	2026-06-06	2025-03-23-Math Cafe-7 Math Olympiad related Youtube channels.md
+1903807724913381755	2025-03-23	2026-06-06	2025-03-23-Pramod Goyal-The blog that taught everyone about opti.md
+1903839935276130431	2025-03-23	2026-06-06	2025-03-23-FFmpeg-FFmpeg makes extensive use of hand-writt.md
+1904262884877578331	2025-03-25	2026-06-06	2025-03-25-ℏεsam-Top 10 YouTube channels to learn AI from.md
+1904707727194042539	2025-03-26	2026-06-06	2025-03-26-Sean Welleck-Lecture 18 Advanced Inference Strategie.md
+1905178394280730685	2025-03-27	2026-06-06	2025-03-27-Stutii-me trying to make Ghibli art without cha.md
+1905767628347785221	2025-03-29	2026-06-06	2025-03-29-Matthew Berman-Vid coming soon.md
+1906756351050523018	2025-03-31	2026-06-06	2025-03-31-Sebastian Raschka-Coded Llama 3.2 model from scratch and s.md
+1907089321775206810	2025-04-01	2026-06-06	2025-04-01-Marc Lou-Anyone can get 1,000 visitors for $0 by.md
+1907280876343534032	2025-04-02	2026-06-06	2025-04-02-Romee Panchal-Here are five challenging projects to he.md
+1907344040032690265	2025-04-02	2026-06-06	2025-04-02-Swapna Kumar Panda-Linear Algebra.md
+1907538901377392713	2025-04-03	2026-06-06	2025-04-03-Ryan Hoover-We just backed a founder for the second.md
+1907716144514908325	2025-04-03	2026-06-06	2025-04-03-Swapna Kumar Panda-Exercises in Machine Learning.md
+1907776864191656388	2025-04-03	2026-06-06	2025-04-03-Nelly;-The best websites to read andor downloa.md
+1907831805723685293	2025-04-03	2026-06-06	2025-04-03-Swapna Kumar Panda-When it comes to System Design,.md
+1907838956596822194	2025-04-03	2026-06-06	2025-04-03-Probability and Statistics-Introduction to Machine Learning Class N.md
+1907846768311631912	2025-04-03	2026-06-06	2025-04-03-Yuvraj Singh (smolhub.com)-Everyone use this tool to find relevant.md
+1908174456289423673	2025-04-04	2026-06-06	2025-04-04-chansung-Let's understand GRPO w the web page bu.md
+1908189982247817497	2025-04-04	2026-06-06	2025-04-04-Sleepy (MLDL)-Machine learning and AI.md
+1908406027302883814	2025-04-05	2026-06-06	2025-04-05-Romee Panchal-If you want project-focused learning, ch.md
+1908436979928490357	2025-04-05	2026-06-06	2025-04-05-Swapna Kumar Panda-Math Foundations for Computer Science.md
+1908448780959310190	2025-04-05	2026-06-06	2025-04-05-Piyush 100x-Image Generation Models Are Stupid Simpl.md
+1908565968022061496	2025-04-05	2026-06-06	2025-04-05-Mohit Mishra-I was quite occupied last couple of mont.md
+1908588164895105299	2025-04-06	2026-06-06	2025-04-06-Varun Mayya-alright — demo done today. I think it we.md
+1908594518636519809	2025-04-06	2026-06-06	2025-04-06-Ankit Jxa-Was a part of this. You cannot outdo thi.md
+1908791857972486615	2025-04-06	2026-06-06	2025-04-06-Swapna Kumar Panda-Data Structures & Algorithms using Pyth.md
+1909319840479035791	2025-04-08	2026-06-06	2025-04-08-Xiaolong Wang-Test-Time Training (TTT) is now on Video.md
+1909467562804756831	2025-04-08	2026-06-06	2025-04-08-Sean Welleck-Excited to give a tutorial on Transforme.md
+1909932819242959189	2025-04-09	2026-06-06	2025-04-09-Neo Kim-I struggled with system design—until I l.md
+1910092408253267979	2025-04-10	2026-06-06	2025-04-10-Sean Welleck-Had a fun time giving the tutorial at.md
+1910205467176964397	2025-04-10	2026-06-06	2025-04-10-SumitM-As a MERN developer,.md
+1910232861174616162	2025-04-10	2026-06-06	2025-04-10-Div-@elliotarledge @CatAstro_Piyush @novasar.md
+1910249236576563533	2025-04-10	2026-06-06	2025-04-10-Elliot Arledge-how i run cuda kernel experiments absurd.md
+1910363431141802416	2025-04-10	2026-06-06	2025-04-10-Sam Altman-httpst.coBxS2AMASA7.md
+1910434189704339893	2025-04-11	2026-06-06	2025-04-11-wh-If you liked this compression perspectiv.md
+1910519045658468401	2025-04-11	2026-06-06	2025-04-11-Math Cafe-📚 What are your favorite Linear Algebra.md
+1910675068428173761	2025-04-11	2026-06-06	2025-04-11-Anas-Top 15 React Interview Questions.md
+1910714603052417024	2025-04-11	2026-06-06	2025-04-11-Jacob Zietek-any good resources for people getting in.md
+1910766477546045783	2025-04-12	2026-06-06	2025-04-12-Manoj Sakunthalan R-My First Ever Podcast Interview 🤩.md
+1910974646280724735	2025-04-12	2026-06-06	2025-04-12-Manu Arora-Just dropped a step by step guide to fre.md
+1910995465140670611	2025-04-12	2026-06-06	2025-04-12-ℏεsam-a fresh 100-page book on Matrix Calculus.md
+1911042709504094547	2025-04-12	2026-06-06	2025-04-12-Phil Eaton-My favorite technical blogs httpst.co.md
+1911376047116857653	2025-04-13	2026-06-06	2025-04-13-@levelsio-🚀 Fastest growing digital nomad spots i.md
+1911399269103284568	2025-04-13	2026-06-06	2025-04-13-Skilled Coder-Backend System Design for Rate Limiter.md
+1911637287907238013	2025-04-14	2026-06-06	2025-04-14-Nirant-Naive RAG is Dead. Here’s Why.md
+1911674984981758077	2025-04-14	2026-06-06	2025-04-14-svs-Yesterday @ghoseb and I got together on.md
+1911992586514157744	2025-04-15	2026-06-06	2025-04-15-Skilled Coder-REST vs GraphQL vs gRPC – When to Use vs.md
+1912001040163188991	2025-04-15	2026-06-06	2025-04-15-Romee Panchal-Linear algebra for ML and data science.md
+1912174451086577703	2025-04-15	2026-06-06	2025-04-15-MIT CSAIL-A free MIT course that uses Python to so.md
+1912181885314175450	2025-04-15	2026-06-06	2025-04-15-Valeriy M., PhD, MBA, CQF-The best way to learn #machinelearning i.md
+1912513003921998000	2025-04-16	2026-06-06	2025-04-16-Madan Khadka-Ever wanted to build your own OS from sc.md
+1912575098357445040	2025-04-17	2026-06-06	2025-04-17-Swapna Kumar Panda-Understanding Machine Learning.md
+1912861780885586187	2025-04-17	2026-06-06	2025-04-17-Skilled Coder-Security Concepts Every Developer Should.md
+1912878622463103323	2025-04-17	2026-06-06	2025-04-17-Swapna Kumar Panda-Mathematics for Computer Science from.md
+1912932448805298305	2025-04-17	2026-06-06	2025-04-17-Readiculous_-Zohnerism is commonly seen in all major.md
+1913027555218587813	2025-04-18	2026-06-06	2025-04-18-Sean Welleck-And to finish off, Lectures 21 - 23.md
+1913246092462104671	2025-04-18	2026-06-06	2025-04-18-dex-may have hit a nerve here...it all start.md
+1913410672282702121	2025-04-19	2026-06-06	2025-04-19-Math Cafe-Mathematical Foundations of Reinforceme.md
+1913410994422091899	2025-04-19	2026-06-06	2025-04-19-Math Cafe-UC Berkeley's Introduction to Mathemati.md
+1913543126712721860	2025-04-19	2026-06-06	2025-04-19-Swapna Kumar Panda-Open Guide to Data Structures and Algor.md
+1914182172405318004	2025-04-21	2026-06-06	2025-04-21-Timon Wong-Chat, i been submitting to directories b.md
+1914241228549283853	2025-04-21	2026-06-06	2025-04-21-Mazen — saacc-list 100 is a subjective list of things.md
+1914318267893649918	2025-04-21	2026-06-06	2025-04-21-Sergiu  AI Directories-@t31kx You need to hit Paid and Free dir.md
+1914500652941894111	2025-04-22	2026-06-06	2025-04-22-Deedy-o3, study all the content Stanford  MI.md
+1914966657044496634	2025-04-23	2026-06-06	2025-04-23-Raj Dabre-Here's a fun mini project for you imple.md
+1915180709402103820	2025-04-24	2026-06-06	2025-04-24-Hatice Ozen-We've been limited to Claude Desktop and.md
+1915318367868665897	2025-04-24	2026-06-06	2025-04-24-Simon Späti 🏔️-If you want to get up to speed fast on d.md
+1915389205171314748	2025-04-24	2026-06-06	2025-04-24-Vishal S Pandey-I interviewed for an ML research interns.md
+1915709687892238724	2025-04-25	2026-06-06	2025-04-25-Alex Prompter-Most believe that Chain-of-Thought is en.md
+1915730570593632600	2025-04-25	2026-06-06	2025-04-25-Alex Prompter-Steal my o3 prompt to learn 100+ prompt.md
+1915805584189952060	2025-04-25	2026-06-06	2025-04-25-GitHub Projects Community-A curated knowledge bank every developer.md
+1915838978718158890	2025-04-26	2026-06-06	2025-04-26-Ollin Boer Bohan (✈️ CVPR June 3-7)-I trained a neural network to mimic a fo.md
+1915841834414199146	2025-04-26	2026-06-06	2025-04-26-jason-15 minutes to everything you need to kno.md
+1916127553762238495	2025-04-26	2026-06-06	2025-04-26-Emanuele Totaro-TikTok’s Creator Search Insights for ASO.md
+1916130348473176158	2025-04-26	2026-06-06	2025-04-26-matt palmer-I created a prompt library for the new G.md
+1916154401309479018	2025-04-26	2026-06-06	2025-04-26-al3rez-How we cut Cursor mistakes by 70%.md
+1916180805451235355	2025-04-26	2026-06-06	2025-04-26-Jamie Voynow-Not saying you should lie on your resume.md
+1916184243018891447	2025-04-26	2026-06-06	2025-04-26-santi-the book httpst.cosjfJtXIkeS.md
+1916197804214456393	2025-04-26	2026-06-06	2025-04-26-François Fleuret-What do you think are the most important.md
+1916402292879691869	2025-04-27	2026-06-06	2025-04-27-Skai.-A daily boost of intelligence.md
+1916440316426543600	2025-04-27	2026-06-06	2025-04-27-Marko Denic-Learn programming by playing games.md
+1916875249200824352	2025-04-28	2026-06-06	2025-04-28-Piyush-literal goldmine. so much to learn here..md
+1916908062507499951	2025-04-28	2026-06-06	2025-04-28-Vision Transformers-its been an exciting few weeks finding m.md
+1916991707117457822	2025-04-29	2026-06-06	2025-04-29-ℏεsam-You are NOT a software engineer. https.md
+1917290855817187828	2025-04-30	2026-06-06	2025-04-30-The Boring Marketer-how to turn Claude into your social medi.md
+1917483606743691504	2025-04-30	2026-06-06	2025-04-30-Saurabh Kumar-Lilian's blogs are one of the biggest re.md
+1917592641388306934	2025-04-30	2026-06-06	2025-04-30-Raj Dabre-Here's a simple exercise which you can t.md
+1917854234554323378	2025-05-01	2026-06-06	2025-05-01-amrit-@JanaSunrise @csprimer httpst.co4FSS.md
+1918325386737533175	2025-05-02	2026-06-06	2025-05-02-Shiqi Chen-🚀🔥 Thrilled to announce our ICML25 pap.md
+1918959577292230850	2025-05-04	2026-06-06	2025-05-04-Ahmad-One of the best guides on LLM Sampling h.md
+1919493604151603270	2025-05-06	2026-06-06	2025-05-06-ℏεsam-this guy just shared how to become a kag.md
+1919691697652695387	2025-05-06	2026-06-06	2025-05-06-Paras Chopra-Interesting paper. httpst.cozAU33V9n.md
+1919716690465571032	2025-05-06	2026-06-06	2025-05-06-Jack Morris-take a year out of your life and read th.md
+1919802805499425074	2025-05-06	2026-06-06	2025-05-06-Archie Sengupta-one of the best youtube channels for com.md
+1920052204422984017	2025-05-07	2026-06-06	2025-05-07-David Pfau-Read Kevin Murphy, Chris Bishop and Davi.md
+1920103718621700549	2025-05-07	2026-06-06	2025-05-07-Arpit Bhayani-The fomo of not building in AI is real..md
+1920128501895807251	2025-05-07	2026-06-06	2025-05-07-pdawg-I’ve seen a ton of devs struggling to pi.md
+1920483619375661254	2025-05-08	2026-06-06	2025-05-08-Sumanth-Hands-On Large Language Models!.md
+1920744614501511430	2025-05-09	2026-06-06	2025-05-09-Swapna Kumar Panda-Mathematics for Machine Learning.md
+1920869525547086242	2025-05-09	2026-06-06	2025-05-09-pdawg-Here you go —.md
+1921368644069765486	2025-05-11	2026-06-06	2025-05-11-Andrej Karpathy-We're missing (at least one) major parad.md
+1921990929033957587	2025-05-12	2026-06-06	2025-05-12-ℏεsam-if you want to learn RL but focused on L.md
+1922044124112302418	2025-05-13	2026-06-06	2025-05-13-Vaibhav (VB) Srivastav-you can actually just do things - that's.md
+1922099978958209267	2025-05-13	2026-06-06	2025-05-13-ₕₐₘₚₜₒₙ-The Big Book of Large Language Models h.md
+1922980601243619338	2025-05-15	2026-06-06	2025-05-15-Paras Chopra-Don't know who wants to hear this, but I.md
+1923064911501914216	2025-05-15	2026-06-06	2025-05-15-Pramod Goyal-I want to write a blog talking about the.md
+1923094200301560074	2025-05-16	2026-06-06	2025-05-16-ℏεsam-Harvard’s AI Research Experience free co.md
+1923397980415213896	2025-05-16	2026-06-06	2025-05-16-Santiago-Zerve has been the best platform for wri.md
+1923400874577002765	2025-05-16	2026-06-06	2025-05-16-Dwarkesh Patel-.@huggingface papers forum is a great re.md
+1923597669492224226	2025-05-17	2026-06-06	2025-05-17-Ashish Pratap Singh-4 GitHub Repositories to Prepare for 4 D.md
+1923622260864066019	2025-05-17	2026-06-06	2025-05-17-Pieter-@TweetLuckyDay @mrlesk @levelsio WireGua.md
+1923804575561076972	2025-05-17	2026-06-06	2025-05-17-ludwig-those were such fun times httpst.coD.md
+1923973051680772191	2025-05-18	2026-06-06	2025-05-18-Ashish Pratap Singh-I Created a GitHub Repository to Learn A.md
+1924065426465501642	2025-05-18	2026-06-06	2025-05-18-Joseph Suarez 🐡-They used hundreds of GPUs and way more.md
+1924527490351169964	2025-05-19	2026-06-06	2025-05-19-Percy Liang-What would truly open-source AI look lik.md
+1924791591841271928	2025-05-20	2026-06-06	2025-05-20-Jason Zhou-MCP clearly has demand,.md
+1924802723045912736	2025-05-20	2026-06-06	2025-05-20-Swapna Kumar Panda-Foundations of Machine Learning - from.md
+1925209221165129913	2025-05-21	2026-06-06	2025-05-21-Ian Nuttall-10 MCP BIZ IDEAS TO MAKE $10K+ MRR.md
+1925230151123578915	2025-05-21	2026-06-06	2025-05-21-Luis Serrano-I've concluded a series of videos on Rei.md
+1925582540179488813	2025-05-22	2026-06-06	2025-05-22-dynomight-DumPy Like NumPy except it's OK if you'.md
+1925683461760626934	2025-05-23	2026-06-06	2025-05-23-🚨 AI News  TestingCatalog-@AravSrinivas Outlook no. But scheduled.md
+1925683786664096051	2025-05-23	2026-06-06	2025-05-23-Aravind Srinivas-Tasks scheduling is coming super soon. A.md
+1925930502113866093	2025-05-23	2026-06-06	2025-05-23-Lucas Beyer (bl16)-Holy shit, DumPy is actually genius..md
+1925942348082516432	2025-05-23	2026-06-06	2025-05-23-Sasha Rush-Strong recommend for this book and the J.md
+1925950208967381264	2025-05-23	2026-06-06	2025-05-23-GREG ISENBERG-THE BIGGEST HACK TO FINDING STARTUP IDEA.md
+1926080458405609496	2025-05-24	2026-06-06	2025-05-24-Aadit Sheth-This guy literally shows how to deep div.md
+1927271335807377906	2025-05-27	2026-06-06	2025-05-27-Jaynit Makwana-BREAKING Email platforms are officially.md
+1927336960542065129	2025-05-27	2026-06-06	2025-05-27-Brendan Jowett-This is insane..md
+1927351102443299210	2025-05-27	2026-06-06	2025-05-27-Maria Inês-I bet you just built an app and have zer.md
+1927366098485162124	2025-05-27	2026-06-06	2025-05-27-Vishwastam Shukla-Ever feel like the best roles are behind.md
+1927430992916058325	2025-05-27	2026-06-06	2025-05-27-ₕₐₘₚₜₒₙ-thank me later..md
+1927850858802303482	2025-05-29	2026-06-06	2025-05-29-ℒ-these may be of interest as a high-altit.md
+1928309067077865823	2025-05-30	2026-06-06	2025-05-30-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Mathematics for Inference &amp; Machine.md
+1928440828428513770	2025-05-30	2026-06-06	2025-05-30-Tivadar Danka-The wait is over the Mathematics of Mac.md
+1928745919068967396	2025-05-31	2026-06-06	2025-05-31-Ashwin Sankar-🚨 I'm releasing Notebook 0 a week earli.md
+1928886861537181764	2025-06-01	2026-06-06	2025-06-01-Harsh Bhatt-This book is a good resource to learn Me.md
+1929494359436620003	2025-06-02	2026-06-06	2025-06-02-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Algorithms for AI &amp; ML - from Stanfo.md
+1929580067123810561	2025-06-02	2026-06-06	2025-06-02-pdawg-Tower Research Capital had one of the mo.md
+1929941961416290568	2025-06-03	2026-06-06	2025-06-03-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-MIT's Matrix Calculus for Machine Learni.md
+1930144009449582814	2025-06-04	2026-06-06	2025-06-04-Hashmitha-☆83.md
+1930146166718476505	2025-06-04	2026-06-06	2025-06-04-ani-If you are in tech, and looking for some.md
+1930269245734306150	2025-06-04	2026-06-06	2025-06-04-Pedro Cuenca-KV Caching is essential for the speed (a.md
+1930324966266024229	2025-06-04	2026-06-06	2025-06-04-Quentin Anthony-Inspired by “minimal implementation“ pro.md
+1930336877569077392	2025-06-05	2026-06-06	2025-06-05-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Top 50 LLM Interview Questions  https.md
+1930658445071700438	2025-06-05	2026-06-06	2025-06-05-Abhinav Upadhyay-A few months back I wrote this article t.md
+1930730096572117222	2025-06-06	2026-06-06	2025-06-06-Deep-ML-Great new video explaining how backprop.md
+1930964475991232711	2025-06-06	2026-06-06	2025-06-06-Pramod Goyal-Possibly the greatest lecture series on.md
+1931343923542446305	2025-06-07	2026-06-06	2025-06-07-Paras Chopra-Strongly, strongly recommend reading thi.md
+1931950376720429111	2025-06-09	2026-06-06	2025-06-09-Romee Panchal-Testing your skills is one of the best w.md
+1931996691110182992	2025-06-09	2026-06-06	2025-06-09-Nina-The best way to learn how AI agents real.md
+1932320909807005780	2025-06-10	2026-06-06	2025-06-10-Yash Bhardwaj-I'm compiling a list of tech bro movies.md
+1932424676200100252	2025-06-10	2026-06-06	2025-06-10-Swapna Kumar Panda-Stanford's FREE AI & ML Courses.md
+1932475687899627847	2025-06-10	2026-06-06	2025-06-10-ℏεsam-If you know MLOps you are already ahead.md
+1932742625511289058	2025-06-11	2026-06-06	2025-06-11-ℏεsam-this repo is gold! a collection of LLM a.md
+1932851227701751995	2025-06-11	2026-06-06	2025-06-11-Julian Goldie SEO-N8N FULL COURSE 5 HOURS (Build &amp; Aut.md
+1933062676412051666	2025-06-12	2026-06-06	2025-06-12-Swapna Kumar Panda-When it comes to Mathematics,.md
+1933138512460857590	2025-06-12	2026-06-06	2025-06-12-Ashutosh Maheshwari-I love discussing caching strategy in sy.md
+1933332236096471384	2025-06-13	2026-06-06	2025-06-13-Rohan Paul-On arXiv, there’s a 200+ page overview b.md
+1933347441874776344	2025-06-13	2026-06-06	2025-06-13-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Mathematical Theory Of Deep Learning.md
+1933506642051805518	2025-06-13	2026-06-06	2025-06-13-Marc Lou-Launching your startup on a new Twitter.md
+1933510667106930758	2025-06-13	2026-06-06	2025-06-13-Math Cafe-U of Michigan's Notes on  Mathematics f.md
+1933544128287228123	2025-06-13	2026-06-06	2025-06-13-AA-hand-controlled arpeggiator, drum machin.md
+1933623410266976628	2025-06-14	2026-06-06	2025-06-14-ℏεsam-i loved this collection of ai engineerin.md
+1933929884197310955	2025-06-14	2026-06-06	2025-06-14-Niels Rogge-Cognition, the company behind Devin, ear.md
+1933966025676009872	2025-06-15	2026-06-06	2025-06-15-Phillip Isola-Our computer vision textbook is now avai.md
+1934618478524199126	2025-06-16	2026-06-06	2025-06-16-AA-this project is now open source (🔗 in c.md
+1934709717898809845	2025-06-17	2026-06-06	2025-06-17-Yuvraj Singh (smolhub.com)-For VAE intro this is best series on YT!.md
+1934983471912591612	2025-06-17	2026-06-06	2025-06-17-Unsloth AI-We made a complete Guide on Reinforcemen.md
+1935239723393687635	2025-06-18	2026-06-06	2025-06-18-Nithin Kamath-Btw, if you want to run a quick credit c.md
+1935328683113464169	2025-06-18	2026-06-06	2025-06-18-Sebastian Raschka-Understanding and Coding KV Caching From.md
+1935364819999404335	2025-06-18	2026-06-06	2025-06-18-karan-day in ml grind 36.md
+1935383804031681005	2025-06-18	2026-06-06	2025-06-18-neural nets.-what are some good resources for quantiz.md
+1935385661143687614	2025-06-18	2026-06-06	2025-06-18-Saurabh Kumar-A very good starter on weight quantizati.md
+1935458532037640211	2025-06-19	2026-06-06	2025-06-19-Percy Liang-Wrapped up Stanford CS336 (Language Mode.md
+1935521726437495095	2025-06-19	2026-06-06	2025-06-19-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Probability Theory &amp; Examples https.md
+1935580106208268657	2025-06-19	2026-06-06	2025-06-19-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-20 Interview Question of RAG with Detail.md
+1935638379863171181	2025-06-19	2026-06-06	2025-06-19-pdawg-this guy singlehandedly made me realize.md
+1936049715147071651	2025-06-20	2026-06-06	2025-06-20-Sebastian Raschka-@unsorsodicorda Here’s the longer versio.md
+1936261194337354067	2025-06-21	2026-06-06	2025-06-21-Victor-I studied Deep Learning from Prof Pratos.md
+1936283624497914110	2025-06-21	2026-06-06	2025-06-21-Shivam Bhadani-Since placement season is starting soon,.md
+1936421733520777608	2025-06-21	2026-06-06	2025-06-21-Swapna Kumar Panda-Pen and Paper Exercises in Machine Lear.md
+1936426439043346499	2025-06-21	2026-06-06	2025-06-21-Python Coding-AI is difficult to learn, but not anymor.md
+1936443274526330997	2025-06-21	2026-06-06	2025-06-21-Ian Nuttall-while cluely spend that $15m on marketin.md
+1936663550472393160	2025-06-22	2026-06-06	2025-06-22-Victor-A nice free book to learn Linear Algebra.md
+1936672341666230754	2025-06-22	2026-06-06	2025-06-22-Tom Dörr-Course for learning about large language.md
+1936704658350686315	2025-06-22	2026-06-06	2025-06-22-ℏεsam-I think i might have found the new love.md
+1936709242574221794	2025-06-22	2026-06-06	2025-06-22-Nina-Google’s 69-page whitepaper on Prompt En.md
+1936999965970374876	2025-06-23	2026-06-06	2025-06-23-Aishwarya Nevrekar-Collection of awesome LLM apps.md
+1937031363385082261	2025-06-23	2026-06-06	2025-06-23-himanshu-for any one getting started ignore all t.md
+1937556712287826147	2025-06-24	2026-06-06	2025-06-24-jason-why your rag system feels broken it's s.md
+1937744815841575032	2025-06-25	2026-06-06	2025-06-25-pdawg-ropenai.md
+1937781740355092848	2025-06-25	2026-06-06	2025-06-25-Petar Ivanov-If you want to get good at software engi.md
+1938872203233374558	2025-06-28	2026-06-06	2025-06-28-Pramod Goyal-It is insane how underrated these blogs.md
+1939363811938726073	2025-06-29	2026-06-06	2025-06-29-Deedy-This 67 page AI report on how 300 execs.md
+1939404967565238480	2025-06-30	2026-06-06	2025-06-30-Sebastian Raschka-Since it's summer, and more or less inte.md
+1939596107287499061	2025-06-30	2026-06-06	2025-06-30-Omar Sanseviero-Open Models Meetup in Bangalore! 🥳.md
+1940001774062248419	2025-07-01	2026-06-06	2025-07-01-Paras Chopra-Forget vibecoding, I did vibe-researchin.md
+1940294149955358882	2025-07-02	2026-06-06	2025-07-02-Suhail-Probably 90% fake and most links are gon.md
+1940578319713685642	2025-07-03	2026-06-06	2025-07-03-Jessie Frazelle-Absolutely no offense to the people who.md
+1940598129243631947	2025-07-03	2026-06-06	2025-07-03-Shubham Saboo-This guy literally built a massive datab.md
+1941771182979846474	2025-07-06	2026-06-06	2025-07-06-pdawg-Some very interesting blogs I read past.md
+1941839116338929760	2025-07-06	2026-06-06	2025-07-06-ℏεsam-This is a playlist of 9 AI & ML youtube.md
+1941905885917548917	2025-07-06	2026-06-06	2025-07-06-Adithya S K-it's strange that not many people know a.md
+1942337715413868805	2025-07-08	2026-06-06	2025-07-08-Will McGugan-things you can do --with uv.md
+1942537335452885136	2025-07-08	2026-06-06	2025-07-08-Yuvraj Singh (smolhub.com)-PPO (RL) peeps bookmark this!.md
+1942610759701151831	2025-07-08	2026-06-06	2025-07-08-Sophia Yang, Ph.D.-New @MistralAI cookbook Self-Supervised.md
+1942707613742821825	2025-07-09	2026-06-06	2025-07-09-Nathan Lambert-no, claude, I'm not going to accept that.md
+1942853658653384952	2025-07-09	2026-06-06	2025-07-09-Pramod Goyal-Not like my typical posts, but this is d.md
+1943692968013025457	2025-07-11	2026-06-06	2025-07-11-Joseph Suarez 🐡-httpst.cos0VGtSBmMU.md
+1943726396184178958	2025-07-11	2026-06-06	2025-07-11-pdawg-Some interesting blogs I read this week.md
+1943990059377598535	2025-07-12	2026-06-06	2025-07-12-Tom Dörr-n8n workflow templates for building AI a.md
+1944352258751418550	2025-07-13	2026-06-06	2025-07-13-熊师傅 weight decay 了吗-some of my own thoughts and opinions beh.md
+1944435751174955342	2025-07-13	2026-06-06	2025-07-13-Wu Haoning-I joined Kimi the same day R1 released..md
+1944567656730030130	2025-07-14	2026-06-06	2025-07-14-Jean de Dieu Nyandwi-Reinforcement Learning of Large Language.md
+1944756514142494835	2025-07-14	2026-06-06	2025-07-14-ℏεsam-this repo is actually gold. machine lear.md
+1944835468551708905	2025-07-15	2026-06-06	2025-07-15-Chroma-Introducing our latest technical report.md
+1944952630473642172	2025-07-15	2026-06-06	2025-07-15-Atul Dubal-Get your latest Gen AI news at.md
+1945487853443776903	2025-07-16	2026-06-06	2025-07-16-Harshil Tomar-Just Recorded a 40+ min Tutorial on How.md
+1945906105361862774	2025-07-17	2026-06-06	2025-07-17-Helicone-We believe LLMOps is the new DevOps..md
+1945946719255941516	2025-07-18	2026-06-06	2025-07-18-Alfredo Canziani-My @NYUDataScience colleague, Carlos Fer.md
+1948774323679830382	2025-07-25	2026-06-06	2025-07-25-AVB-This is an awesome article. The best par.md
+1949866301473927283	2025-07-28	2026-06-06	2025-07-28-Shreya Shankar-no one asked for a list of every AI eval.md
+1950158633645363465	2025-07-29	2026-06-06	2025-07-29-Bo-Finally, a 45 page literature review of.md
+1950174819997167871	2025-07-29	2026-06-06	2025-07-29-Dmitrii Kovanikov-Occasionally, I watch an engineer work w.md
+1950214155337687506	2025-07-29	2026-06-06	2025-07-29-ℏεsam-a few months ago i shared this interacti.md
+1950240248006414710	2025-07-29	2026-06-06	2025-07-29-jason-How do you approach chunking very long d.md
+1950241320318226630	2025-07-29	2026-06-06	2025-07-29-Adi Singh-Last week, we launched @agentmail live t.md
+1950465768782778773	2025-07-30	2026-06-06	2025-07-30-yashaswi.-redis doesn’t lose your data. here’s how.md
+1950744989115588749	2025-07-31	2026-06-06	2025-07-31-Shubham Saboo-4 LLM fine-tuning libraries you need to.md
+1950823281558438158	2025-07-31	2026-06-06	2025-07-31-Romee Panchal-This repo is awesome. It features RAG, A.md
+1950852155008770555	2025-07-31	2026-06-06	2025-07-31-Louis Gleeson-I finally understand how large language.md
+1950904476413354355	2025-07-31	2026-06-06	2025-07-31-solstICE of Astarte-Make your own vpn.md
+1950911731993362745	2025-07-31	2026-06-06	2025-07-31-Sumanth-Learn how LLMs work under the hood!.md
+1950924810508251511	2025-07-31	2026-06-06	2025-07-31-kanishka-A good overview from @helicone_ai on LLM.md
+1951013813144191452	2025-08-01	2026-06-06	2025-08-01-jason-notes from @julianeagu 's talk on hallic.md
+1951045648356352447	2025-08-01	2026-06-06	2025-08-01-Dominique Paul-Interested in robot learning but not sur.md
+1951153419277967773	2025-08-01	2026-06-06	2025-08-01-Nina-“Learn AI” is everywhere. But where do t.md
+1951192112269054113	2025-08-01	2026-06-06	2025-08-01-Pramod Goyal-This is possibly the best resource to le.md
+1951242795512897972	2025-08-01	2026-06-06	2025-08-01-JNS-holy sh!t, this guy only pushes on Frida.md
+1951260903841968553	2025-08-01	2026-06-06	2025-08-01-Victor-This Free comprehensive guide will teach.md
+1951285036285599759	2025-08-01	2026-06-06	2025-08-01-Math Cafe-MIT's Introduction to Computational Thi.md
+1951445785486434654	2025-08-02	2026-06-06	2025-08-02-Pramod Goyal-I just learned LU decomposition from him.md
+1951489488439345313	2025-08-02	2026-06-06	2025-08-02-Kirk Borne-Foundations of LLMs.md
+1951577221753094399	2025-08-02	2026-06-06	2025-08-02-Andrej Karpathy-2024 everyone releasing their own Chat.md
+1951638452073611452	2025-08-02	2026-06-06	2025-08-02-Phil Eaton-The next book we're reading in the Softw.md
+1951657349380288888	2025-08-02	2026-06-06	2025-08-02-Gappy (Giuseppe Paleologo)-I did not know that, for any  random var.md
+1952048356710039700	2025-08-03	2026-06-06	2025-08-03-clem 🤗-Every tech company can and should train.md
+1952183883648172273	2025-08-04	2026-06-06	2025-08-04-Sachin-I couldn’t have said this better - Ever.md
+1952950400006676887	2025-08-06	2026-06-06	2025-08-06-Juned Khatri  Engineer Turned Recruiter-Job Hunting in tech This might help..md
+1952975378571772261	2025-08-06	2026-06-06	2025-08-06-Pramod Goyal-Python concepts to make you 10x more eff.md
+1953244495430205585	2025-08-07	2026-06-06	2025-08-07-Hamel Husain-TOC for the open book Beyond Naive RAG.md
+1953393671786893475	2025-08-07	2026-06-06	2025-08-07-Chris Laub-If you’re serious about mastering LLMs,.md
+1953931108816761286	2025-08-09	2026-06-06	2025-08-09-Yuvraj Singh (smolhub.com)-Everyone check this.md
+1954017289981829231	2025-08-09	2026-06-06	2025-08-09-Desmond-I'm not gatekeeping anymore.md
+1954081728525742365	2025-08-09	2026-06-06	2025-08-09-Nirant-Apple just dropped a killer open-source.md
+1954188530298900687	2025-08-09	2026-06-06	2025-08-09-tokenbender-is it possible to pretrain a language mo.md
+1955315042078859310	2025-08-12	2026-06-06	2025-08-12-Dorsa-Awesome that people find the ML from scr.md
+1955520236670816272	2025-08-13	2026-06-06	2025-08-13-basvanopheusden-A few weeks ago, I started a new job at.md
+1956185918605582373	2025-08-15	2026-06-06	2025-08-15-shivam ✶-Stumbled on this YouTube playlist about.md
+1956271235329089771	2025-08-15	2026-06-06	2025-08-15-ℏεsam-There is no better place on the internet.md
+1956362013942428087	2025-08-15	2026-06-06	2025-08-15-Sumanth-7 GitHub repositories that will help you.md
+1956462158138712426	2025-08-16	2026-06-06	2025-08-16-LlamaIndex 🦙-Transform unstructured legal documents i.md
+1956768779339218952	2025-08-16	2026-06-06	2025-08-16-riccardo busetti ☻-The fact that courses like this (.md
+1956777735541702812	2025-08-16	2026-06-06	2025-08-16-Machina-this github is an AI agent goldmine RAG.md
+1957126315250733214	2025-08-17	2026-06-06	2025-08-17-maharshi-this repo is a good place to start learn.md
+1957141315088728276	2025-08-17	2026-06-06	2025-08-17-Jerry Liu-Build a knowledge graph over any legal d.md
+1957239934395601324	2025-08-18	2026-06-06	2025-08-18-Rohan Paul-One of the best resource on Reinforcemen.md
+1957378397174390910	2025-08-18	2026-06-06	2025-08-18-Madan Khadka-LLM inference engine using C++ and CUDA.md
+1957447351011840336	2025-08-18	2026-06-06	2025-08-18-Jacob Austin-Today we're putting out an update to the.md
+1957457504251658360	2025-08-18	2026-06-06	2025-08-18-Weaviate AI Database-Still struggling with RAG retrieval qual.md
+1957491866846499095	2025-08-18	2026-06-06	2025-08-18-Swapna Kumar Panda-Linear Algebra.md
+1957497655111872901	2025-08-18	2026-06-06	2025-08-18-Fang-Pen Lin-Just published my new article, Marketpl.md
+1957539203983765730	2025-08-19	2026-06-06	2025-08-19-Jay Cummings-I am starting a sequence of videos on my.md
+1957696784853262667	2025-08-19	2026-06-06	2025-08-19-Rohan Paul-👨‍🔧 Github The all-in-one 100% open-s.md
+1957901631879802970	2025-08-20	2026-06-06	2025-08-20-ludwig-This is an incredible blog from Stephen.md
+1958060705221136612	2025-08-20	2026-06-06	2025-08-20-Mustafa-if you are a programmer who avoids math.md
+1958163536619712770	2025-08-20	2026-06-06	2025-08-20-Rohit Kumar Tiwari-Want to ace your next LLM interview.md
+1958526082241479016	2025-08-21	2026-06-06	2025-08-21-Ahmad-One of the best guides on LLM Sampling o.md
+1958786968327753760	2025-08-22	2026-06-06	2025-08-22-Math Cafe-Harvard's lecture notes on Probability,.md
+1958798980516647152	2025-08-22	2026-06-06	2025-08-22-Vivek Galatage-CMU's course on Advanced Database System.md
+1958854131629924807	2025-08-22	2026-06-06	2025-08-22-Jaydeep-I learnt Terraform using this playlist,.md
+1958857919497224456	2025-08-22	2026-06-06	2025-08-22-maharshi-this channel is too good to be true http.md
+1958889823147892940	2025-08-22	2026-06-06	2025-08-22-LaurieWired-@maharshii psst go look at @SzymonOzog_.md
+1958963777573200323	2025-08-23	2026-06-06	2025-08-23-Probability and Statistics-Policy Gradients in RL.md
+1959109916498465237	2025-08-23	2026-06-06	2025-08-23-Kirk Borne-[Download 1048-page PDF eBook].md
+1959165800818122762	2025-08-23	2026-06-06	2025-08-23-Kentaro Wada-Just finished the vid, it was literally.md
+1959227875812327726	2025-08-23	2026-06-06	2025-08-23-Rohit Kumar Tiwari-90% of deep learning projects start with.md
+1959297250279965044	2025-08-23	2026-06-06	2025-08-23-Ayman Al-Abdullah 🧱-@sachdh High Output Managment by Andy Gr.md
+1959343132753170675	2025-08-24	2026-06-06	2025-08-24-Math Cafe-MIT's Optimization Methods.md
+1959455386630603212	2025-08-24	2026-06-06	2025-08-24-Kirk Borne-Pen and Paper Exercises in #MachineLear.md
+1959499651075170468	2025-08-24	2026-06-06	2025-08-24-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Shoutout to @Sumanth_077 for curating an.md
+1959590095138275598	2025-08-24	2026-06-06	2025-08-24-Rohit Kumar Tiwari-The Ultimate Guide to Fine-Tuning LLMs..md
+1959611642557444572	2025-08-24	2026-06-06	2025-08-24-Sumanth-Stanford University released the best ch.md
+1959618872996237703	2025-08-24	2026-06-06	2025-08-24-Victor-🔥Massive collection of Google Colab not.md
+1959687917926064438	2025-08-25	2026-06-06	2025-08-25-Rimsha Bhardwaj-$50,000 worth of AI training just became.md
+1959873392926220769	2025-08-25	2026-06-06	2025-08-25-Alexey Grigorev-Free tutorial Build an LLM-based agent.md
+1959923132170641429	2025-08-25	2026-06-06	2025-08-25-maharshi-holy freaking shit, who makes videos of.md
+1959980249246253178	2025-08-25	2026-06-06	2025-08-25-Sumanth-Hands-On Large Language Models!.md
+1960040848051372379	2025-08-25	2026-06-06	2025-08-25-Towaki Takikawa  瀧川永遠希-Great slides on verifiers for reasoning.md
+1960077614577532992	2025-08-26	2026-06-06	2025-08-26-Tom Lynch-who did I miss httpst.coW2TzFW7ZXI.md
+1960133571001368915	2025-08-26	2026-06-06	2025-08-26-KinhQuoc-I need AI Engineering blogs or playbooks.md
+1960146812230324515	2025-08-26	2026-06-06	2025-08-26-Eugene Yan-lol I guess I have to send an image. get.md
+1960286184518680846	2025-08-26	2026-06-06	2025-08-26-ƬⲘ-writing a blog to answer most of ur ques.md
+1960320264626938125	2025-08-26	2026-06-06	2025-08-26-Fleetwood-Absolutely love posts like this by @Guan.md
+1960326737952133586	2025-08-26	2026-06-06	2025-08-26-Manoj-Some good reddit communities.md
+1960468832641835052	2025-08-27	2026-06-06	2025-08-27-Dmitrii Kovanikov-I’m confused..md
+1960564178676027873	2025-08-27	2026-06-06	2025-08-27-Yuvraj Singh (smolhub.com)-httpsjaketae.github.iostudygan-math.md
+1960606709216633250	2025-08-27	2026-06-06	2025-08-27-Math Cafe-Cambridge's Mathematics of Machine Lear.md
+1960609256681431281	2025-08-27	2026-06-06	2025-08-27-Dmitrii Kovanikov-Since this is trending, here’s a complet.md
+1960639014685343781	2025-08-27	2026-06-06	2025-08-27-Marko Denic-I found this great repo Free Domain For.md
+1960673705916502205	2025-08-27	2026-06-06	2025-08-27-Tivadar Danka-The single most undervalued fact of line.md
+1960673959005053251	2025-08-27	2026-06-06	2025-08-27-Tivadar Danka-The Mathematics of Machine Learning book.md
+1960701623375945909	2025-08-27	2026-06-06	2025-08-27-Ashish Pratap Singh-15 Blogs to Learn Top 15 Design Patterns.md
+1960729224794513705	2025-08-27	2026-06-06	2025-08-27-Pramod Goyal-One of the most beautiful blogs I have c.md
+1960731271488819646	2025-08-27	2026-06-06	2025-08-27-Pramod Goyal-Someone went forward and wrote the most.md
+1960732226242457940	2025-08-27	2026-06-06	2025-08-27-ℏεsam-a reminder that there is a perfect free.md
+1960734948375322821	2025-08-27	2026-06-06	2025-08-27-Debasish (দেবাশিস্) Ghosh 🇮🇳-Finger trees are possibly the coolest da.md
+1960777228771582423	2025-08-28	2026-06-06	2025-08-28-maharshi-i love how @gaunernst has explained ever.md
+1960782255728812096	2025-08-28	2026-06-06	2025-08-28-Paul Liang-A bit late, but finally got around to po.md
+1960831511047102581	2025-08-28	2026-06-06	2025-08-28-Caglar-Video lectures, MIT MAS.S60 How To AI (A.md
+1960957453866078614	2025-08-28	2026-06-06	2025-08-28-Dmitrii Kovanikov-As an SWE,.md
+1960976538838381040	2025-08-28	2026-06-06	2025-08-28-Lucas Beyer (bl16)-At which of these places did you have th.md
+1961062044947410972	2025-08-28	2026-06-06	2025-08-28-ptk-Blueprint worth $2000.md
+1961066031214166304	2025-08-28	2026-06-06	2025-08-28-Avinash Singh-YC-backed Startups in India for Job Seek.md
+1961087253754577068	2025-08-28	2026-06-06	2025-08-28-arya ☁️-wrote a short blogpost on what I think a.md
+1961099580910747758	2025-08-28	2026-06-06	2025-08-28-Xander Chin-wrote a piece on how we do tiling and gr.md
+1961128638725923119	2025-08-28	2026-06-06	2025-08-28-Andrej Karpathy-Transforming human knowledge, sensors an.md
+1961150414591594799	2025-08-29	2026-06-06	2025-08-29-Pramod Goyal-This is possibly one of the greatest rep.md
+1961212509286994228	2025-08-29	2026-06-06	2025-08-29-Guohao Li 🐫-Sir, we built this. A RL environment for.md
+1961232442720706705	2025-08-29	2026-06-06	2025-08-29-Saining Xie-good question... thinking back to pre-LL.md
+1961487689947254828	2025-08-29	2026-06-06	2025-08-29-Modular-Modular engineers are using Mojo with Nv.md
+1961500667987857789	2025-08-30	2026-06-06	2025-08-30-Aryan V S-friendship with triton and cute has ende.md
+1961713002438123536	2025-08-30	2026-06-06	2025-08-30-Jannik-just added a new role - we're looking fo.md
+1961723067165507838	2025-08-30	2026-06-06	2025-08-30-Rohan Paul-This Github has a very wide collection o.md
+1961742970715333041	2025-08-30	2026-06-06	2025-08-30-Victor-I have compiled links to all the best co.md
+1961778858304422311	2025-08-30	2026-06-06	2025-08-30-Harsh Bhatt-Fundamental RL algorithms. httpst.co.md
+1961779021135466808	2025-08-30	2026-06-06	2025-08-30-konstantinpaulus-WebGPU inference might be the most under.md
+1961855055079801054	2025-08-30	2026-06-06	2025-08-30-ℏεsam-Thousands of dudes paid $2500 for this A.md
+1961990951640907989	2025-08-31	2026-06-06	2025-08-31-Paul Solt-Amazing AI dev workflow insights from @s.md
+1962017548482085114	2025-08-31	2026-06-06	2025-08-31-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Machine LearningData Science Interview.md
+1962203097071075469	2025-08-31	2026-06-06	2025-08-31-ℏεsam-this is a repo to die for..md
+1962523780028231742	2025-09-01	2026-06-06	2025-09-01-alex zhang-All the recordings for the @GPU_MODE x @.md
+1962531745967869987	2025-09-01	2026-06-06	2025-09-01-Lior Alexander-The best fine-tuning guide you'll find o.md
+1962545137613173124	2025-09-01	2026-06-06	2025-09-01-Aleksa Gordić (水平问题)-New in-depth blog post - Inside vLLM A.md
+1962884521780555881	2025-09-02	2026-06-06	2025-09-02-Pramod Goyal-This is not practical in any sense, but.md
+1962950394893447178	2025-09-03	2026-06-06	2025-09-03-ℏεsam-a senior engineer at google just dropped.md
+1963291351484690654	2025-09-03	2026-06-06	2025-09-03-Dan Kornas-Machine Learning System Design.md
+1963413321270661455	2025-09-04	2026-06-06	2025-09-04-nathan chen-some recent reads about ml that i've enj.md
+1963461643557625868	2025-09-04	2026-06-06	2025-09-04-scofield-@Krishna70284154 @karpathy @rasbt https.md
+1963462442576433337	2025-09-04	2026-06-06	2025-09-04-AI Daily Feed 🕸️-Grab your coffee and read this blog, Wor.md
+1963533878154449072	2025-09-04	2026-06-06	2025-09-04-Every Movie Plug-Drop your favourite military movie. http.md
+1963593160375898117	2025-09-04	2026-06-06	2025-09-04-Swapna Kumar Panda-Stanford's Courses on AI & ML (FREE).md
+1963597469033357647	2025-09-04	2026-06-06	2025-09-04-Max Mynter-Today I signed with @MistralAI as a Rese.md
+1963719480598511721	2025-09-05	2026-06-06	2025-09-05-John Hewitt-My first NLP lectures at Columbia are in.md
+1963789763309191250	2025-09-05	2026-06-06	2025-09-05-Damek-Assignment 4 filtering language modelin.md
+1963905193977786569	2025-09-05	2026-06-06	2025-09-05-Rohan Paul-👨‍🔧 Github The absolute best reposito.md
+1963960047886590180	2025-09-05	2026-06-06	2025-09-05-Stanford Online-New Stanford CS231N Deep Learning for Co.md
+1964024315638403231	2025-09-05	2026-06-06	2025-09-05-Google AI Studio-httpst.coadm7MDnRWR.md
+1964059904584409473	2025-09-06	2026-06-06	2025-09-06-Sean Welleck-Excited to teach Advanced NLP at CMU aga.md
+1964070412163203499	2025-09-06	2026-06-06	2025-09-06-ℏεsam-if you want to start 2026 mastering the.md
+1964119083504341135	2025-09-06	2026-06-06	2025-09-06-Pramod Goyal-Definitely check out his other blogs. I.md
+1964153389337760155	2025-09-06	2026-06-06	2025-09-06-Shubham Saboo-Run Claude Code, Cursor, Gemini CLI dire.md
+1964175547375960140	2025-09-06	2026-06-06	2025-09-06-Swapna Kumar Panda-Linear Algebra.md
+1964246350083604918	2025-09-06	2026-06-06	2025-09-06-Alessio Devoto-Thanks for the kind words @goyal__pramod.md
+1964301833192530277	2025-09-06	2026-06-06	2025-09-06-Neo Kim-How to become a world-class software eng.md
+1964327597543698499	2025-09-06	2026-06-06	2025-09-06-ℏεsam-AI Engineer Interview Question https.md
+1964413597507080439	2025-09-07	2026-06-06	2025-09-07-Simon Willison-I wrote about how shockingly effective G.md
+1964652494702911651	2025-09-07	2026-06-06	2025-09-07-will brown-who are the best up-and-coming technical.md
+1964718545683837376	2025-09-07	2026-06-06	2025-09-07-Pramod Goyal-Niche ML blogs (week 1) httpst.coVUE.md
+1964777367832010923	2025-09-08	2026-06-06	2025-09-08-Damek-OK assignment 5 may be more fun.md
+1964831652963922082	2025-09-08	2026-06-06	2025-09-08-Pramod Goyal-The greatest document of all time about.md
+1964966256760828088	2025-09-08	2026-06-06	2025-09-08-Vinay K-@goyal__pramod Please share the link of.md
+1965025338041475429	2025-09-08	2026-06-06	2025-09-08-Pramod Goyal-The best book on AI Agents so far!! http.md
+1965232271642034181	2025-09-09	2026-06-06	2025-09-09-机器之心 JIQIZHIXIN-Antonio Gulli, a Google Distinguished En.md
+1965233261635883284	2025-09-09	2026-06-06	2025-09-09-Victor-This playlist on YouTube explains 96 mos.md
+1965380415335862277	2025-09-09	2026-06-06	2025-09-09-Victoria Slocum-Think all embeddings work the same way.md
+1965606736473284773	2025-09-10	2026-06-06	2025-09-10-Elliot Arledge-DO NOT buy a gpu to write kernels. use @.md
+1965623924651327576	2025-09-10	2026-06-06	2025-09-10-himanshu-quite an interesting read httpst.coj.md
+1965887095337013453	2025-09-11	2026-06-06	2025-09-11-Wevolver-A software package called Deep-Live-Cam.md
+1965910401436045683	2025-09-11	2026-06-06	2025-09-11-Turing Post-.@karpathy is AI’s favorite wandering na.md
+1966011331108282637	2025-09-11	2026-06-06	2025-09-11-Nirant-The current endorsed stack for agents ac.md
+1966078512651284855	2025-09-11	2026-06-06	2025-09-11-Kartik-One of the most underrated Playlist to l.md
+1966172854585885134	2025-09-11	2026-06-06	2025-09-11-ℏεsam-AI Engineer Interview Question 4 https.md
+1966180158609699289	2025-09-11	2026-06-06	2025-09-11-Latent.Space-🆕 Everything you should know about Cont.md
+1966181151929937991	2025-09-11	2026-06-06	2025-09-11-swyx-Lance is SUCH a rare enjoyable treat to.md
+1966344526559326662	2025-09-12	2026-06-06	2025-09-12-Nirant-For the love of all that is holy, please.md
+1966364203939410235	2025-09-12	2026-06-06	2025-09-12-Aryan Mittal-If you can’t sit through 7 hrs of multit.md
+1966413957679428054	2025-09-12	2026-06-06	2025-09-12-λux-solid in-depth explanation of paged atte.md
+1966501071355830435	2025-09-12	2026-06-06	2025-09-12-Yacine Mahdid-the emergence of attention sinks in LLMs.md
+1966527740804304921	2025-09-12	2026-06-06	2025-09-12-Diana Cai-The application for a research fellowshi.md
+1966550625178538490	2025-09-12	2026-06-06	2025-09-12-Amanda Bertsch-..md
+1966754454335877460	2025-09-13	2026-06-06	2025-09-13-Abhishek Nair-Ditch overcrowded job search platforms a.md
+1966873370340847811	2025-09-13	2026-06-06	2025-09-13-Pramod Goyal-A beautiful book by Google DeepMind, exp.md
+1967115460887122389	2025-09-14	2026-06-06	2025-09-14-Debasish (দেবাশিস্) Ghosh 🇮🇳-Would you hire a developer who uses a co.md
+1967178623204606168	2025-09-14	2026-06-06	2025-09-14-Yuvraj Singh (smolhub.com)-Best intro to post training in LLMs.md
+1967255897312530491	2025-09-14	2026-06-06	2025-09-14-Pramod Goyal-Niche AI blogs (Week 2) httpst.cog30.md
+1967279680135815645	2025-09-14	2026-06-06	2025-09-14-Vivek Galatage-The CUDA C++ Programming Guide is excell.md
+1967614546153226512	2025-09-15	2026-06-06	2025-09-15-Pramod Goyal-Btw, this is the best book ever on Linea.md
+1967789701479444843	2025-09-16	2026-06-06	2025-09-16-Kevin Patrick Murphy-I'm pleased to announce another (fairly.md
+1967866903331999807	2025-09-16	2026-06-06	2025-09-16-Asfi-To use GEPA (best optimizer in DSPy) you.md
+1968036808207515788	2025-09-17	2026-06-06	2025-09-17-Yossi Matias-Today we are releasing a research experi.md
+1968236513810087975	2025-09-17	2026-06-06	2025-09-17-Lakshya A Agrawal-In this context, GEPA works as a prompt.md
+1968294760210456756	2025-09-17	2026-06-06	2025-09-17-Raj Dabre-Really proud of Google's focus on educat.md
+1968605653804491056	2025-09-18	2026-06-06	2025-09-18-Jochem Gietema-Liked this talk by @giffmana about compu.md
+1968824436372455744	2025-09-19	2026-06-06	2025-09-19-ℏεsam-We need more blog posts like this. We ne.md
+1969613159691378958	2025-09-21	2026-06-06	2025-09-21-Vivek Galatage-📚 Programming Massively Parallel Proces.md
+1970524623964942530	2025-09-23	2026-06-06	2025-09-23-purusha - neti-vivek is a monster..md
+1970570889617170793	2025-09-24	2026-06-06	2025-09-24-Kaien Yang-Fully packed first class! Excited to TA.md
+1970610290724339804	2025-09-24	2026-06-06	2025-09-24-Azalia Mirhoseini-Very excited to teach CS329A Self-Impro.md
+1970820769543262649	2025-09-24	2026-06-06	2025-09-24-Victoria Slocum-How does HNSW actually work.md
+1970866425687691673	2025-09-24	2026-06-06	2025-09-24-nathan chen-(16) triton kernels are a great way to.md
+1971231846907498582	2025-09-25	2026-06-06	2025-09-25-Catherine Arnett-I have a new blog post about the so-call.md
+1971236922321445163	2025-09-25	2026-06-06	2025-09-25-Pramod Goyal-I always wondered, what does it mean to.md
+1971295111406551303	2025-09-26	2026-06-06	2025-09-26-Max Mynter-You asked, I deliver (2 weeks late)..md
+1971471537204232269	2025-09-26	2026-06-06	2025-09-26-biraj is in SF-@paraschopra a good read on high agency.md
+1971500080072208674	2025-09-26	2026-06-06	2025-09-26-Lucas Beyer (bl16)-Great blogpost walking through tokenizat.md
+1971571423157407824	2025-09-26	2026-06-06	2025-09-26-rayhana-What in the neural networks is going on.md
+1971857934817615979	2025-09-27	2026-06-06	2025-09-27-Kartik-founded a goldmine here httpst.cotSQ.md
+1971867372962058576	2025-09-27	2026-06-06	2025-09-27-Zuhaitz-How to create an OS from scratch.md
+1971943042925154399	2025-09-27	2026-06-06	2025-09-27-Hasan Toor-I finally understand how large language.md
+1971981319937970294	2025-09-27	2026-06-06	2025-09-27-Harnidh Kaur-There’s a 10k word manifesto and rally c.md
+1972073445648424970	2025-09-28	2026-06-06	2025-09-28-Julian Schrittwieser-As a researcher at a frontier lab I’m of.md
+1972320338165084466	2025-09-28	2026-06-06	2025-09-28-wh-This was a fantastic read..md
+1972529207235461379	2025-09-29	2026-06-06	2025-09-29-rayhana-Deep-dived into tokenization while worki.md
+1972648423494234557	2025-09-29	2026-06-06	2025-09-29-Manu Arora-Excited for this one 💯.md
+1972669924649705829	2025-09-29	2026-06-06	2025-09-29-Jia-Bin Huang-If you find your timeline is full of GRP.md
+1972696444101632151	2025-09-29	2026-06-06	2025-09-29-Aleksa Gordić (水平问题)-New in-depth blog post time Inside NVI.md
+1972712110854434974	2025-09-29	2026-06-06	2025-09-29-himanshu-&gt; Claude Sonnet 4.5.md
+1972726875056390146	2025-09-29	2026-06-06	2025-09-29-Turing Post-PPO vs GRPO vs REINFORCE – a workflow br.md
+1972990422055080199	2025-09-30	2026-06-06	2025-09-30-anshuman-Techniques I'd master if building RAG sy.md
+1973055239864590479	2025-09-30	2026-06-06	2025-09-30-Abhishek Bhardwaj-For the past year I’ve been building Arr.md
+1973071014528430254	2025-09-30	2026-06-06	2025-09-30-swyx-most underrated talk of the AIE Online t.md
+1973350936257888593	2025-10-01	2026-06-06	2025-10-01-GREG ISENBERG-i've been thinking about sora 2 (what it.md
+1973405958786429285	2025-10-01	2026-06-06	2025-10-01-Chris Barber-What advice do you have for mid-career.md
+1973429761528709393	2025-10-01	2026-06-06	2025-10-01-ray-if you're early in your career ( 5 year.md
+1973438346501501302	2025-10-01	2026-06-06	2025-10-01-Jubayer Ibn Hamid-Exploration is fundamental to RL. Yet po.md
+1973445608632623417	2025-10-01	2026-06-06	2025-10-01-Ellen Xu-Check out our work on RL exploration. It.md
+1973616805361979782	2025-10-02	2026-06-06	2025-10-02-Jaydeep-Ansible is another skill I added to my r.md
+1973626847511585267	2025-10-02	2026-06-06	2025-10-02-Ziniu Li-🚀 Excited to share our work at Bytedanc.md
+1973631960346939629	2025-10-02	2026-06-06	2025-10-02-Priyanshu Priyank-Perfect place to start reading about hig.md
+1973697466886472026	2025-10-02	2026-06-06	2025-10-02-Ashutosh Maheshwari-Database stuff I’d study if I wanted to.md
+1973738363053330653	2025-10-02	2026-06-06	2025-10-02-himanshu-this is quite a based writeup by @johnsc.md
+1973797591813869778	2025-10-02	2026-06-06	2025-10-02-Nouha Dziri-Interesting to see Bytedance working on.md
+1973852760480330009	2025-10-03	2026-06-06	2025-10-03-Elliot Arledge-everything you need to get started in on.md
+1973978559426273762	2025-10-03	2026-06-06	2025-10-03-Jaydeep-Another concept that should not be alien.md
+1974328880564752525	2025-10-04	2026-06-06	2025-10-04-Peyman Milanfar-How Kernel Regression is related to Atte.md
+1974429454358220800	2025-10-04	2026-06-06	2025-10-04-Ahmad-- you are.md
+1974619127500206297	2025-10-05	2026-06-06	2025-10-05-Rishabh Anand (in SF)-This is a super cool topic! I did a clas.md
+1974794103021044001	2025-10-05	2026-06-06	2025-10-05-George Grigorev-Just trained a 70M-param LLM to &lt;20 p.md
+1974889915646427588	2025-10-05	2026-06-06	2025-10-05-Adithya S K-Write deep learning code on your laptop.md
+1974999215140167740	2025-10-06	2026-06-06	2025-10-06-Gauri Gupta-Published my personal notes from intervi.md
+1975105467694424440	2025-10-06	2026-06-06	2025-10-06-Sergio Paniego-A few days ago, @thinkymachines released.md
+1975225159662579856	2025-10-06	2026-06-06	2025-10-06-Elliot Arledge-80 min interview with Cerebras CEO @andr.md
+1975296068654145995	2025-10-07	2026-06-06	2025-10-07-Pramod Goyal-My favorite thing to do, Dive deep into.md
+1975504016483500359	2025-10-07	2026-06-06	2025-10-07-Tanay Vaswani-Amazing engineering reads by @BenjDicken.md
+1975788454740181039	2025-10-08	2026-06-06	2025-10-08-Jiacheng Liu-Ever wondered what CAN'T be transformed.md
+1975933025004519683	2025-10-08	2026-06-06	2025-10-08-Joseph Suarez-PufferLib - Reinforcement Learning Agent.md
+1975939253680120152	2025-10-08	2026-06-06	2025-10-08-Shashwat Goel-There's been confusion on the importance.md
+1976003993093701953	2025-10-09	2026-06-06	2025-10-09-Probability and Statistics-The math behind self-attention powers mo.md
+1976156463203864666	2025-10-09	2026-06-06	2025-10-09-will brown-have heard from a number of people latel.md
+1976296503154016450	2025-10-09	2026-06-06	2025-10-09-sadernoheart-day 70100 of GPU Programming.md
+1976356350801441244	2025-10-10	2026-06-06	2025-10-10-Ben Burtenshaw-deepmind just dropped a handy little col.md
+1976600903793959396	2025-10-10	2026-06-06	2025-10-10-D4rsh🦅-found a repo that has a massive collecti.md
+1976623087710781942	2025-10-10	2026-06-06	2025-10-10-Leonie-If you're late to the whole memory in A.md
+1976644520835166536	2025-10-10	2026-06-06	2025-10-10-sadernoheart-day 71100 of GPU Programming.md
+1976682258950983725	2025-10-10	2026-06-06	2025-10-10-Desmond-i built a $2.5M ARR in 18 months with.md
+1976695893912174792	2025-10-10	2026-06-06	2025-10-10-snimu-New blog post httpst.co4gqT0wXsit.md
+1976706134779347304	2025-10-10	2026-06-06	2025-10-10-Vivek Galatage-The question Why do CPUs have multiple.md
+1976719792808902676	2025-10-11	2026-06-06	2025-10-11-λux-prof. jianlin's site is goldmine for res.md
+1976830085253480662	2025-10-11	2026-06-06	2025-10-11-Jerason Banes  Architect of Convirgance-It’s a bit easier to just explain how we.md
+1976921332764774537	2025-10-11	2026-06-06	2025-10-11-Tom Dörr-intro to PyTorch tensors, operations, an.md
+1977102921335816666	2025-10-12	2026-06-06	2025-10-12-kitze · supermac.io 🐦‍🔥-fkin lying ass bullshitter httpst.co.md
+1977208797891354957	2025-10-12	2026-06-06	2025-10-12-Nathan Wilbanks-This is literally the most in depth reso.md
+1977296682782970035	2025-10-12	2026-06-06	2025-10-12-Nina-Harvard Professor reveals the 5-phase pa.md
+1977297607564435720	2025-10-12	2026-06-06	2025-10-12-adi-just found an absolutely golden blog for.md
+1977329904028111150	2025-10-12	2026-06-06	2025-10-12-Jeffrey Emanuel-Public Service Announcement.md
+1977390683938771094	2025-10-12	2026-06-06	2025-10-12-wh-I am convinced this post about GPU Inter.md
+1977398805348724794	2025-10-12	2026-06-06	2025-10-12-Philipp Schmid-Most agents today are shallow while lo.md
+1977480424654885048	2025-10-13	2026-06-06	2025-10-13-kalomaze-@HoachuckJulien for example, Learning b.md
+1977702269622616087	2025-10-13	2026-06-06	2025-10-13-Phil Eaton-My favorite technical blogs httpst.co.md
+1977704772594463096	2025-10-13	2026-06-06	2025-10-13-Phil Eaton-DDIA, the MIT distributed systems course.md
+1977755427569111362	2025-10-13	2026-06-06	2025-10-13-Andrej Karpathy-Excited to release new repo nanochat!.md
+1977805424469709008	2025-10-14	2026-06-06	2025-10-14-arya-this is going to take me a few days to f.md
+1977818834695565396	2025-10-14	2026-06-06	2025-10-14-Sean Welleck-We've reached fall break! In case you mi.md
+1977837401449127996	2025-10-14	2026-06-06	2025-10-14-whosane-@dwarkesh_sp yes. on top of that i came.md
+1977847048218292307	2025-10-14	2026-06-06	2025-10-14-Dmitrii Kovanikov-This is how I was taught C++ at ITMO Uni.md
+1977903078985679234	2025-10-14	2026-06-06	2025-10-14-eigenron-btw, @isaacbautistas has an awesome vide.md
+1977921902779019614	2025-10-14	2026-06-06	2025-10-14-Neil Suji-@dwarkesh_sp httpst.coiUPfkGJ20m.md
+1977960712434483276	2025-10-14	2026-06-06	2025-10-14-Shubh Srivastava-mad inspiring stuff for anyone who wants.md
+1977995499744735677	2025-10-14	2026-06-06	2025-10-14-Dwarkesh Patel-Really enjoying @1a3orn ‘s blog..md
+1978062142709326053	2025-10-14	2026-06-06	2025-10-14-Ben Burtenshaw-nanochat day 1 sharing everything we ha.md
+1978082005972582579	2025-10-14	2026-06-06	2025-10-14-merve-the team at @Alibaba_Qwen literally cook.md
+1978116122890448899	2025-10-14	2026-06-06	2025-10-14-Santiago-I've never seen the Python community emb.md
+1978133615780258043	2025-10-14	2026-06-06	2025-10-14-Richard Sutton-@kkkaaaaaappp Read the textbook..md
+1978139908486148262	2025-10-14	2026-06-06	2025-10-14-Sachin-Israel Palestine conflict might need 25.md
+1978160629111525398	2025-10-14	2026-06-06	2025-10-14-Dmitrii Kovanikov-I just discovered the entire playlist of.md
+1978202832877609355	2025-10-15	2026-06-06	2025-10-15-Mrinal-@chandudotcc httpst.coo26XlI1Xa8.md
+1978314007434989947	2025-10-15	2026-06-06	2025-10-15-Isaac Btesh-Been using @comet  for 2 months... By fa.md
+1978451784021447157	2025-10-15	2026-06-06	2025-10-15-Yacine Mahdid-ever wondered what an RLVR environment i.md
+1978496958630130005	2025-10-15	2026-06-06	2025-10-15-sankalp-your honor i object, i dont know about h.md
+1978506490253062499	2025-10-15	2026-06-06	2025-10-15-Pau Labarta Bajo-Advice for AI engineers.md
+1978555337260126538	2025-10-16	2026-06-06	2025-10-16-juggernaut-probably the best website to get into ge.md
+1978750631956324702	2025-10-16	2026-06-06	2025-10-16-Jean de Dieu Nyandwi-Exactly the same 2 courses I thought see.md
+1978754079439364521	2025-10-16	2026-06-06	2025-10-16-Kartikey-This book is just insane on Probability.md
+1978867802883936714	2025-10-16	2026-06-06	2025-10-16-Surya-To solve AGI, we must first solve Geogue.md
+1979092581091811825	2025-10-17	2026-06-06	2025-10-17-Anirudh-good things often go unnoticed, go check.md
+1979218665917612071	2025-10-17	2026-06-06	2025-10-17-Pramod Goyal-I read it halfway through, and my mind i.md
+1979337313265291348	2025-10-18	2026-06-06	2025-10-18-Antonio Sarosi-Last year I wrote my own database from s.md
+1979562635470278922	2025-10-18	2026-06-06	2025-10-18-razak wants to go to sf-great read by.md
+1979606021636014363	2025-10-18	2026-06-06	2025-10-18-ℏεsam-Stanford just released a new course for.md
+1979614420792979634	2025-10-18	2026-06-06	2025-10-18-Mason Wang-(12) i felt like no one actually teache.md
+1979750285015953716	2025-10-19	2026-06-06	2025-10-19-CM-I absolutely love it when I see people w.md
+1980065695208784340	2025-10-20	2026-06-06	2025-10-20-Chanwoo Park-httpshowtoscalenn.github.io.md
+1980650366913163460	2025-10-21	2026-06-06	2025-10-21-nanda-New post  🎉.md
+1980758359226593518	2025-10-22	2026-06-06	2025-10-22-ℏεsam-this is crazy. an upcoming 1,000-page O'.md
+1981030346037612847	2025-10-22	2026-06-06	2025-10-22-elvis-🎓Stanford CME295 Transformers & LLMs.md
+1981043232030281831	2025-10-22	2026-06-06	2025-10-22-Diyi Yang-Thanks.md
+1981043790157938990	2025-10-22	2026-06-06	2025-10-22-Swapna Kumar Panda-Foundations of Machine Learning.md
+1981302619982483607	2025-10-23	2026-06-06	2025-10-23-sharpeye-probably the cleanest backend playlist t.md
+1981370980174811172	2025-10-23	2026-06-06	2025-10-23-Keith-I wonder how many people have looked up.md
+1981389648695025849	2025-10-23	2026-06-06	2025-10-23-Elana Simon-New blog post The bug that taught me mo.md
+1981441567392154076	2025-10-24	2026-06-06	2025-10-24-Vivek-winter arc #8 (8hrs).md
+1981528720536965605	2025-10-24	2026-06-06	2025-10-24-ℏεsam-watch this 34-minutes video like your li.md
+1981555781859246451	2025-10-24	2026-06-06	2025-10-24-Jacob Fu-i swear this man is single-handedly keep.md
+1981609907905556646	2025-10-24	2026-06-06	2025-10-24-Amjad Masad-How to Keep Winning.md
+1981685610823008318	2025-10-24	2026-06-06	2025-10-24-Bojan Jakimovski-Tiny Reasoning Language Model (trlm-135).md
+1981707321714880931	2025-10-24	2026-06-06	2025-10-24-Tom-n8n's learning curve is brutal..md
+1981719298117632058	2025-10-24	2026-06-06	2025-10-24-Parul Pandey-I had written a blog some time back on @.md
+1981746327995465816	2025-10-24	2026-06-06	2025-10-24-Andrej Karpathy-Last night I taught nanochat d32 how to.md
+1981755997036421569	2025-10-24	2026-06-06	2025-10-24-Eric Zhang-192 weeks httpst.coDeYN6Ys7hC.md
+1981759873038852522	2025-10-24	2026-06-06	2025-10-24-Harveen Singh Chadha-Yes, even with long articles kimi is ext.md
+1981805290120192398	2025-10-25	2026-06-06	2025-10-25-Pamela Fox-Our Python+AI series is over, but you ca.md
+1981825530501489143	2025-10-25	2026-06-06	2025-10-25-typedfemale-i keep seeing weird performative studyin.md
+1981873918437892349	2025-10-25	2026-06-06	2025-10-25-lucy 🐧-datapoint when i was helping @cis_femal.md
+1982093363928305903	2025-10-25	2026-06-06	2025-10-25-Nathan Lambert-A new essay on the crazy, all or nothing.md
+1982199277527933089	2025-10-26	2026-06-06	2025-10-26-Daniel-oh god httpst.coW6BGG4vaRS.md
+1982378891369914747	2025-10-26	2026-06-06	2025-10-26-merve-friendly reminder that I have a repo ful.md
+1982748606869233848	2025-10-27	2026-06-06	2025-10-27-Nina-Stanford just did something wild. They p.md
+1982817137887473801	2025-10-27	2026-06-06	2025-10-27-Xin Qiu-Our recent ES fine-tuning paper (https.md
+1983177325626720748	2025-10-28	2026-06-06	2025-10-28-krupa-I spent months illustrating how Transfor.md
+1983189716775432599	2025-10-28	2026-06-06	2025-10-28-Jean de Dieu Nyandwi-Reinforcement Learning of Large Language.md
+1983277380212011328	2025-10-29	2026-06-06	2025-10-29-Adriksh-here's a repo full of c practice project.md
+1983330072439234560	2025-10-29	2026-06-06	2025-10-29-juggernaut-heard somewhere that if you want to be g.md
+1983552367971979278	2025-10-29	2026-06-06	2025-10-29-Dickson Tsai-This is by far the best post on advanced.md
+1983714041236484456	2025-10-30	2026-06-06	2025-10-30-Jeffrey Emanuel-@AnthropicAI I have a good approach to d.md
+1983885329619976412	2025-10-30	2026-06-06	2025-10-30-Manoj-Math and ML → Part 1 The Mathematical F.md
+1983911016259055676	2025-10-30	2026-06-06	2025-10-30-Math Cafe-UC Berkeley's Modern Computer Vision.md
+1983929588909797414	2025-10-30	2026-06-06	2025-10-30-Lewis Tunstall-We've just published the Smol Training P.md
+1983930328751153159	2025-10-30	2026-06-06	2025-10-30-elie-Training LLMs end to end is hard. Very e.md
+1984394295428649136	2025-11-01	2026-06-06	2025-11-01-George Grigorev-Curious how frameworks like nanochat act.md
+1984742762168582273	2025-11-02	2026-06-06	2025-11-02-Shubhendu Trivedi-This is such a great write-up. httpst.md
+1984874867389313176	2025-11-02	2026-06-06	2025-11-02-Math Cafe-Mathematical Foundations of Machine Lea.md
+1985145895877529708	2025-11-03	2026-06-06	2025-11-03-Vivek Galatage-An interesting perspective on GPU.md
+1985296470275436930	2025-11-03	2026-06-06	2025-11-03-Vivek Galatage-Start here!.md
+1985678413391126788	2025-11-04	2026-06-06	2025-11-04-Vivek Galatage-The video lectures on the book Programm.md
+1985841697067319510	2025-11-05	2026-06-06	2025-11-05-Sam Altman-interesting post from @boazbaraktcs.md
+1986107545069756438	2025-11-05	2026-06-06	2025-11-05-Timon Wong-@averycode Join one of these httpst.c.md
+1986452285182902780	2025-11-06	2026-06-06	2025-11-06-Tom Yeh-Here's my beginner's lecture series for.md
+1986795788580593948	2025-11-07	2026-06-06	2025-11-07-Jia-Bin Huang-Junior students who have just started do.md
+1986845192356253940	2025-11-07	2026-06-06	2025-11-07-Yacine Mahdid-hey yo folks if you liked the evolutiona.md
+1986880055071670645	2025-11-08	2026-06-06	2025-11-08-10x'er-how many of you can do this httpst.c.md
+1986909385713721780	2025-11-08	2026-06-06	2025-11-08-10x'er-basically all you need to pass interview.md
+1986933580564713695	2025-11-08	2026-06-06	2025-11-08-Raj Dabre-Here's your weekend challenge Implement.md
+1987146093554245827	2025-11-08	2026-06-06	2025-11-08-Joseph Suarez 🐡-Live RL Research on PufferLib w Joseph.md
+1987150436428591305	2025-11-08	2026-06-06	2025-11-08-kache-This is frontier research, live btw.md
+1987232631680053745	2025-11-09	2026-06-06	2025-11-09-Sam Altman-This is an important one, I think. AI pr.md
+1987251161838076040	2025-11-09	2026-06-06	2025-11-09-ℏεsam-what is the most life changing high sign.md
+1987278164679139676	2025-11-09	2026-06-06	2025-11-09-Ben Gold-One of the best startup websites I’ve se.md
+1987341227663253569	2025-11-09	2026-06-06	2025-11-09-himanshu-nvidia has brought a cuda programming cl.md
+1987372126220001393	2025-11-09	2026-06-06	2025-11-09-kalomaze-RL LEARNING WITH LORA A DIVERSE DEEP DI.md
+1987822288851333480	2025-11-10	2026-06-06	2025-11-10-Nina-If you can complete Stanford’s CS229, CS.md
+1987863638141734947	2025-11-10	2026-06-06	2025-11-10-Arpit Bhayani-One coding project that I recommend ever.md
+1988056349570461908	2025-11-11	2026-06-06	2025-11-11-Vivek Galatage-Excellent details on how branches impact.md
+1988518093782667331	2025-11-12	2026-06-06	2025-11-12-himanshu-this has to be the goated blog on diffus.md
+1989052674969596000	2025-11-14	2026-06-06	2025-11-14-Sam-just saw this on LinkedIn.md
+1989300282665386123	2025-11-14	2026-06-06	2025-11-14-juggernaut-took a lot of time and mental effort but.md
+1989359098803150887	2025-11-14	2026-06-06	2025-11-14-Alex Prompter-RIP JSON..md
+1989559334368370753	2025-11-15	2026-06-06	2025-11-15-Angkul-publishing the work i did for the MATS p.md
+1989634152552104011	2025-11-15	2026-06-06	2025-11-15-Nilesh Trivedi-@obadafidi_dada @shri_shobhit Oh yeah, w.md
+1989635528489398413	2025-11-15	2026-06-06	2025-11-15-Nilesh Trivedi-This Think in Math. Write in Code. art.md
+1990145312837578858	2025-11-17	2026-06-06	2025-11-17-Niels Rogge-This is a phenomenal video by @jbhuang06.md
+1990184489981804752	2025-11-17	2026-06-06	2025-11-17-merve-officially written 28 pages over two wee.md
+1990307358027768144	2025-11-17	2026-06-06	2025-11-17-Emily-{.md
+1990515821211496939	2025-11-18	2026-06-06	2025-11-18-Dwarkesh Patel-.@BerenMillidge's blog is insanely good..md
+1990726989171286337	2025-11-18	2026-06-06	2025-11-18-ƬⲘ-just finished a LangChain & LangGraph tu.md
+1990797897860846072	2025-11-18	2026-06-06	2025-11-18-chastronomic-If you're an ML Engineer and you think.md
+1990946901974274052	2025-11-19	2026-06-06	2025-11-19-Manling Li-While discussing spatial intelligence of.md
+1991136935101034618	2025-11-19	2026-06-06	2025-11-19-himanshu-was getting dms for nice resources and a.md
+1991558659533599103	2025-11-20	2026-06-06	2025-11-20-Elijah Kurien-Swapped AdamW with Muon and gradients ex.md
+1991834116787171491	2025-11-21	2026-06-06	2025-11-21-Raj Dabre-Here's a very basic 20ish minute RL prim.md
+1992059712771379404	2025-11-22	2026-06-06	2025-11-22-Uros Popovic-How do two Linux threads read from the s.md
+1992155260945838513	2025-11-22	2026-06-06	2025-11-22-sankalp-will post a blog on how prompt caching w.md
+1992211414623322116	2025-11-22	2026-06-06	2025-11-22-Arpit Bhayani-Wrote an article on how LLM inference wo.md
+1992269054174777375	2025-11-22	2026-06-06	2025-11-22-Dmitrii Kovanikov-I finally finished watching the entire D.md
+1992381322954719529	2025-11-23	2026-06-06	2025-11-23-God of Prompt-my favorite life hack.md
+1992397689837764617	2025-11-23	2026-06-06	2025-11-23-ℏεsam-sensei dropped a new video on the bigges.md
+1992570565128048821	2025-11-23	2026-06-06	2025-11-23-Manthan Gupta-This prompted me to write a blog on How.md
+1992613248169124155	2025-11-23	2026-06-06	2025-11-23-Tech with Mak-Understanding algorithms changes how you.md
+1992801331313348696	2025-11-24	2026-06-06	2025-11-24-Manthan Gupta-publish your work more httpst.coQuMC.md
+1992908298304233655	2025-11-24	2026-06-06	2025-11-24-pulkit mittal-Recently I was interviewing for a switch.md
+1992917035031089294	2025-11-24	2026-06-06	2025-11-24-sky-what are these interviews man httpst..md
+1993324801881260112	2025-11-25	2026-06-06	2025-11-25-Rémi Ouazan-Why are vLLM and transformers so damn fa.md
+1993331453396963416	2025-11-25	2026-06-06	2025-11-25-merve-this blog also has neat illustrations on.md
+1993373245316419601	2025-11-25	2026-06-06	2025-11-25-merve-just putting this out there.md
+1993379472465179083	2025-11-25	2026-06-06	2025-11-25-Pau Labarta Bajo-Advice for AI engineers 💡.md
+1993438649963164121	2025-11-26	2026-06-06	2025-11-26-Kangwook Lee-LLM as a judge has become a dominant way.md
+1993673925218189360	2025-11-26	2026-06-06	2025-11-26-Valeriy M., PhD, MBA, CQF-A math degree is 1000x time more useful.md
+1993729773705871692	2025-11-26	2026-06-06	2025-11-26-Niels Rogge-An amazing blog post dropped on @hugging.md
+1993762593677197682	2025-11-27	2026-06-06	2025-11-27-Dimitris Papailiopoulos-Are you using LLM-as-a-judge Yeah you'r.md
+1993895068290388134	2025-11-27	2026-06-06	2025-11-27-Prime Intellect-Introducing INTELLECT-3 Scaling RL to a.md
+1993898774914310242	2025-11-27	2026-06-06	2025-11-27-wh-Incredible release. It also comes with 1.md
+1994167903462281680	2025-11-28	2026-06-06	2025-11-28-will brown-prime intellect interview question supp.md
+1994385533720768803	2025-11-28	2026-06-06	2025-11-28-Vivek Galatage-The Best a C++ Programmer Can Get.md
+1994476703867920717	2025-11-29	2026-06-06	2025-11-29-François Chollet-Black Friday deal for Deep Learning with.md
+1994562489493667866	2025-11-29	2026-06-06	2025-11-29-ℏεsam-i still believe this repo is the best ro.md
+1994658461624483895	2025-11-29	2026-06-06	2025-11-29-Aarno-Many people I’ve spoken to consider cach.md
+1994823385491370065	2025-11-29	2026-06-06	2025-11-29-sankalp-i have completed writing the post. getti.md
+1994889847035593137	2025-11-30	2026-06-06	2025-11-30-Mahdi E Kahou-Kids, I know you think RL (Reinforcement.md
+1994921355805106590	2025-11-30	2026-06-06	2025-11-30-Eli-Has a single one of these people ever ac.md
+1994960719239139573	2025-11-30	2026-06-06	2025-11-30-Jukan-httpst.coHqxebZors7.md
+1994972805818114123	2025-11-30	2026-06-06	2025-11-30-Ahmad-this was a good read.md
+1995047045565219283	2025-11-30	2026-06-06	2025-11-30-Shobhit Shrivastava-I am reading a book written by someone l.md
+1995173317972775365	2025-11-30	2026-06-06	2025-11-30-Galo Nuño-I totally agree. That book is a gem. Her.md
+1995247669888078299	2025-12-01	2026-06-06	2025-12-01-sankalp-prompt caching is the most bang for buck.md
+1995252483476869422	2025-12-01	2026-06-06	2025-12-01-Abhishek Singh-This is crazy, the one stop shop to lear.md
+1995269089472991273	2025-12-01	2026-06-06	2025-12-01-Elijah Kurien-Probably one of the best collection of b.md
+1995353987806306804	2025-12-01	2026-06-06	2025-12-01-sankalp-[ml grind].md
+1995474470820020303	2025-12-01	2026-06-06	2025-12-01-Daniele Polencic — @danielepolencic@hachyderm.io-Your container does not have GPU drivers.md
+1995490214303953045	2025-12-01	2026-06-06	2025-12-01-Jonathan Whitaker-This video by @jbhuang0604 manages to cr.md
+1995571850911555674	2025-12-02	2026-06-06	2025-12-02-Isaac Flath-Q Why is semantic search for code comin.md
+1995584932350140577	2025-12-02	2026-06-06	2025-12-02-Shreya Shankar-✍️new blog post on the consumption of A.md
+1995595431448121593	2025-12-02	2026-06-06	2025-12-02-stochasm-Details on the trinity architecture that.md
+1995644084325671075	2025-12-02	2026-06-06	2025-12-02-Vivek Galatage-Accidentally landed on the GPU Puzzles b.md
+1995692161887863220	2025-12-02	2026-06-06	2025-12-02-Vivek Galatage-Raph Levien has compiled some great reso.md
+1995862097088159769	2025-12-02	2026-06-06	2025-12-02-Adithya S K-These youtube videos are a banger to und.md
+1996057579756069105	2025-12-03	2026-06-06	2025-12-03-Kevin Patrick Murphy-I am pleased to announce another update.md
+1996103199556862063	2025-12-03	2026-06-06	2025-12-03-Magnus Müller-I stopped searching for APIs. I just gen.md
+1996103623005405231	2025-12-03	2026-06-06	2025-12-03-Browser Use-This is so easy... it feels forbidden.md
+1996116414327828940	2025-12-03	2026-06-06	2025-12-03-Antoine Chaffin-The thread is already very cool, but the.md
+1996127585449763038	2025-12-03	2026-06-06	2025-12-03-Pau Labarta Bajo-RL is back, baby! Here's a course to get.md
+1996250279033839918	2025-12-03	2026-06-06	2025-12-03-Clémentine Fourrier 🍊 is off till Dec 2026 (🪂)-Hey twitter!.md
+1996290275308638417	2025-12-04	2026-06-06	2025-12-04-Maxime Labonne-You don't understand evals.md
+1996303413324509486	2025-12-04	2026-06-06	2025-12-04-Andrew Carr-Behold, the bible of code foundation mod.md
+1996306817639727404	2025-12-04	2026-06-06	2025-12-04-sankalp-if you are interested in agentic code ge.md
+1996322474712330494	2025-12-04	2026-06-06	2025-12-04-dex-this was a really hard talk to write bec.md
+1996462207325057060	2025-12-04	2026-06-06	2025-12-04-λux-found this cool blog while deep diving i.md
+1996557866489323876	2025-12-04	2026-06-06	2025-12-04-Pramod Goyal-A fascinating reading on Python metaclas.md
+1996559047492063543	2025-12-04	2026-06-06	2025-12-04-Pramod Goyal-How are these free! A series of books wi.md
+1996594444670242892	2025-12-04	2026-06-06	2025-12-04-Yacine Mahdid-a small nation worth of ai beginners hav.md
+1996654917742895569	2025-12-05	2026-06-06	2025-12-05-Archie Sengupta-httpst.co8XsYw1krDt.md
+1996659065976729807	2025-12-05	2026-06-06	2025-12-05-Archie Sengupta-In this article, I have tried to cover t.md
+1996873680849092811	2025-12-05	2026-06-06	2025-12-05-Branko-Our database won't scale..md
+1996876559605731610	2025-12-05	2026-06-06	2025-12-05-Caglar-Video lectures, Toronto UofT ECE 1508 Ap.md
+1997071926712225958	2025-12-06	2026-06-06	2025-12-06-John F. Wu-New blog post..md
+1997241493346468192	2025-12-06	2026-06-06	2025-12-06-Camus-Dr. Andrew Huberman dropped a simple, sc.md
+1997275409172574686	2025-12-06	2026-06-06	2025-12-06-Nirant-I suspect the 70%ile often understimates.md
+1997359479462203666	2025-12-06	2026-06-06	2025-12-06-Mike Maples, Jr-This is one of the better takes on the A.md
+1997431667762303022	2025-12-07	2026-06-06	2025-12-07-Vikram-🚀 Want to become a CUDA ninja.md
+1997459906719547535	2025-12-07	2026-06-06	2025-12-07-xjdr-# Why Training MoEs is So Hard.md
+1997489209649590473	2025-12-07	2026-06-06	2025-12-07-Ahmad-i highly recommend watching this talk by.md
+1997494929870987622	2025-12-07	2026-06-06	2025-12-07-wh-Great post!.md
+1997631621470498995	2025-12-07	2026-06-06	2025-12-07-sankalp-i went through 10-15 blogposts by ..md
+1997639089986679112	2025-12-07	2026-06-06	2025-12-07-Joe-Literally what I did the entire second h.md
+1997678229214408840	2025-12-07	2026-06-06	2025-12-07-svs-Actually very cool article..md
+1997728060393795942	2025-12-07	2026-06-06	2025-12-07-Anuja U-I made a Goodreads for academic papers!.md
+1997731670741659726	2025-12-07	2026-06-06	2025-12-07-James Campbell-everyone should go check out Paper Trail.md
+1997836058768339213	2025-12-08	2026-06-06	2025-12-08-Dwarkesh Patel-The Google Scholar PDF Reader extension.md
+1998360151162855817	2025-12-09	2026-06-06	2025-12-09-Swapna Kumar Panda-Machine Learning from Stanford- by Andre.md
+1998583800511738044	2025-12-10	2026-06-06	2025-12-10-Elliot Arledge-someone kindly reached out and asked for.md
+1998732749192954011	2025-12-10	2026-06-06	2025-12-10-Matt Dancho (Business Science)-🚨BREAKING Google just DROPPED a master.md
+1998777571152994654	2025-12-10	2026-06-06	2025-12-10-Pramod Goyal-Okay I had no idea about this!!!.md
+1999093706859942291	2025-12-11	2026-06-06	2025-12-11-subho ghosh-A dense resource.md
+1999894247496122558	2025-12-13	2026-06-06	2025-12-13-Swapna Kumar Panda-Linear Algebra.md
+2000335261239296499	2025-12-15	2026-06-06	2025-12-15-Steve the Beaver-cool but programming is already solved s.md
+2000618911268815249	2025-12-15	2026-06-06	2025-12-15-λux-highly recommend checking out this super.md
+2001000839574643138	2025-12-17	2026-06-06	2025-12-17-Sebastian Aaltonen-My No Graphics API blog post is live!.md
+2001038023434047623	2025-12-17	2026-06-06	2025-12-17-Charlie Marsh-Announcing the Beta release of ty an ex.md
+2001260668369187246	2025-12-17	2026-06-06	2025-12-17-Aman Kharwal-Build these 20 Projects to Master Machin.md
+2001295461874008432	2025-12-17	2026-06-06	2025-12-17-Vivek Galatage-It is essential to understand why branch.md
+2001324278617424017	2025-12-17	2026-06-06	2025-12-17-LlamaIndex 🦙-Ever opened a repo and thought.md
+2001356624855023669	2025-12-17	2026-06-06	2025-12-17-LMSYS Org-How long have you been planning to unde.md
+2001389486677148141	2025-12-18	2026-06-06	2025-12-18-Neal Parikh-An underrated textbook is Advanced Linea.md
+2001408950214742324	2025-12-18	2026-06-06	2025-12-18-Rafi (رافع)-To date, the only linear algebra text I’.md
+2001516987965755548	2025-12-18	2026-06-06	2025-12-18-Hieu Pham-All systems should go through this kind.md
+2001526781984010533	2025-12-18	2026-06-06	2025-12-18-NOTimothyLottes-A reminder I still need to find time to.md
+2001589541120184581	2025-12-18	2026-06-06	2025-12-18-Robert Kirk-We're mentoring for several AI safetyse.md
+2001685214716924141	2025-12-18	2026-06-06	2025-12-18-Aritra-Tokenization is almost always overlooked.md
+2001765344294375533	2025-12-19	2026-06-06	2025-12-19-Pekka Enberg-This is not a blog post, it’s a freaking.md
+2001906615935733976	2025-12-19	2026-06-06	2025-12-19-Vivek Galatage-One of the finest breakdown on CPU pipel.md
+2002016000447828469	2025-12-19	2026-06-06	2025-12-19-elvis-Brilliant post on prompt caching!.md
+2002052237275869599	2025-12-19	2026-06-06	2025-12-19-Vaishnavi-AI-ML Roadmap from scratch.md
+2002065422024335572	2025-12-19	2026-06-06	2025-12-19-Tim Hopper-Several folks in the replies Charlie ask.md
+2002073445438226505	2025-12-19	2026-06-06	2025-12-19-Ahmad-step-by-step LLM Engineering Projects.md
+2002089534188892256	2025-12-20	2026-06-06	2025-12-20-Jeff Dean-Performance Hints.md
+2002092548735799460	2025-12-20	2026-06-06	2025-12-20-Sam Rose-This is it. I’ve peaked. There’s nowhere.md
+2002134130449133813	2025-12-20	2026-06-06	2025-12-20-Dipankar Kumar Singh-Stop everything and read it !.md
+2002251586400297013	2025-12-20	2026-06-06	2025-12-20-Aman Kharwal-The complete AIML Study Plan for 2026..md
+2002318956917346363	2025-12-20	2026-06-06	2025-12-20-Daniel Tan-cool paper studying the differences betw.md
+2002383613837427016	2025-12-20	2026-06-06	2025-12-20-Melvin Vivas-claude skills.md
+2002406685743239198	2025-12-20	2026-06-06	2025-12-20-Jack Culpan-Use these.md
+2002419594519326900	2025-12-20	2026-06-06	2025-12-20-Josh Elman-One of the best explainers of how LLMs w.md
+2002483148689690919	2025-12-21	2026-06-06	2025-12-21-Tivadar Danka-I wrote a 4000-words long article about.md
+2002503851539378489	2025-12-21	2026-06-06	2025-12-21-Rui Wang-The 2025 AI Engineer Reading List, by.md
+2002613874206650529	2025-12-21	2026-06-06	2025-12-21-Vivek Galatage-Quite interesting.md
+2002665906703364446	2025-12-21	2026-06-06	2025-12-21-Kshitij Mishra  AI & Tech-Mathematics for Machine Learning using.md
+2002695128960680094	2025-12-21	2026-06-06	2025-12-21-Tanay Mehta-After leaving my job, I've found some fr.md
+2002712331701350667	2025-12-21	2026-06-06	2025-12-21-Bernhard Mueller-I keep getting asked how to get started.md
+2002725331409756332	2025-12-21	2026-06-06	2025-12-21-Avinash Singh-Might get deleted soon – save it fast! 5.md
+2003026409011417132	2025-12-22	2026-06-06	2025-12-22-sankalp-@crystalsssup check this out.md
+2003168635591004523	2025-12-22	2026-06-06	2025-12-22-will brown-the playbook.md
+2004993959823831219	2025-12-28	2026-06-06	2025-12-28-Drew Breunig-Why I write (and you should too!) https.md
+2005015167894258137	2025-12-28	2026-06-06	2025-12-28-Aiden Bai-astrology for programmers.md
+2005228639961674105	2025-12-28	2026-06-06	2025-12-28-KUNJ SHAH-Most people read research papers for ans.md
+2005231368410992755	2025-12-28	2026-06-06	2025-12-28-KUNJ SHAH-@prajdabre.md
+2005285904420843892	2025-12-28	2026-06-06	2025-12-28-sankalp-claude code is having it's cursor moment.md
+2005289538189738278	2025-12-28	2026-06-06	2025-12-28-andrew chen-Weirdly, 4chan’s top books list might be.md
+2005309889636413915	2025-12-28	2026-06-06	2025-12-28-Elliot Arledge-Remember this.md
+2005714548041580866	2025-12-30	2026-06-06	2025-12-30-Jerry Liu-Giving coding agents access to filesyste.md
+2005755471009857764	2025-12-30	2026-06-06	2025-12-30-ℏεsam-Harvard's just open-sourced their ML Sys.md
+2006037676944736500	2025-12-30	2026-06-06	2025-12-30-Sidi jeddou-If you're a developer, trust me, this is.md
+2006370728594251972	2025-12-31	2026-06-06	2025-12-31-Awni Hannun-Cool new library by @thebasepoint  - vis.md
+2006440158112133362	2026-01-01	2026-06-06	2026-01-01-Joshua Batson-Because I somehow can't stop, I made a l.md
+2006514122977063350	2026-01-01	2026-06-06	2026-01-01-Simon Willison-Here's my enormous round-up of everythin.md
+2006968469972201893	2026-01-02	2026-06-06	2026-01-02-stochasm-cannot express how impressedgrateful I.md
+2006986566896337205	2026-01-02	2026-06-06	2026-01-02-Math Cafe-UC Berkeley's Machine Learning lecture.md
+2007334211469144133	2026-01-03	2026-06-06	2026-01-03-Paras Chopra-Learned something very interesting today.md
+2007512606043504694	2026-01-03	2026-06-06	2026-01-03-Pau Labarta Bajo-RL is back, baby! Here's a course to get.md
+2007726817692795153	2026-01-04	2026-06-06	2026-01-04-Chao Huang-Released just five days ago, DeepTutor h.md
+2007789492405723539	2026-01-04	2026-06-06	2026-01-04-pulkit mittal-Behavioural Questions that Microsoft, Go.md
+2007839718986358897	2026-01-04	2026-06-06	2026-01-04-GE-Holly molly this good article Vibe Code.md
+2008087060851171779	2026-01-05	2026-06-06	2026-01-05-Ruffin Perri-Greno-Europe just opened the gates for 2026.md
+2008171726342091240	2026-01-05	2026-06-06	2026-01-05-pulkit mittal-This is all I had to learn to clear ever.md
+2008180749900648837	2026-01-05	2026-06-06	2026-01-05-Andy Pavlo (@andypavlo.bsky.social)-Here is my latest article on the world o.md
+2008925848552829345	2026-01-07	2026-06-06	2026-01-07-Dan Kornas-Algorithms for AI & ML.md
+2009131298250428923	2026-01-08	2026-06-06	2026-01-08-nader dabit-httpst.coPqGEcSahx8.md
+2009663737469542875	2026-01-09	2026-06-06	2026-01-09-Rohit-httpst.co3MgR2Mp5AV.md
+2010042119121957316	2026-01-10	2026-06-06	2026-01-10-DAN KOE-httpst.coAiGjkp3513.md
+2010335809128538620	2026-01-11	2026-06-06	2026-01-11-Ronnie, the Founders’ Storyteller-This is the best article of every one I’.md
+2010508870129434928	2026-01-12	2026-06-06	2026-01-12-Mohammed Alshehri-My implementation of the Recursive Langu.md
+2010673057011216806	2026-01-12	2026-06-06	2026-01-12-Arjun-Deep Delta Learning..md
+2010751592346030461	2026-01-12	2026-06-06	2026-01-12-DAN KOE-httpst.co7l7Jef99QZ.md
+2010774529120092481	2026-01-12	2026-06-06	2026-01-12-Karan Dalal-LLM memory is considered one of the hard.md
+2010785553529073916	2026-01-13	2026-06-06	2026-01-13-Michael Antonelli-It’s long but WOW did he cook this..md
+2010810802023141688	2026-01-13	2026-06-06	2026-01-13-Eyad-httpst.coDrd9T4nCMJ.md
+2010833702423527728	2026-01-13	2026-06-06	2026-01-13-Machina-he did it again.md
+2010862495221891493	2026-01-13	2026-06-06	2026-01-13-Sarah Catanzaro-Remember when I said test time training.md
+2011041322686353550	2026-01-13	2026-06-06	2026-01-13-Steve Yegge-It's been 12 days since I dropped Gas To.md
+2011462534235386049	2026-01-14	2026-06-06	2026-01-14-Natalie 🇸🇬-httpst.coKx7G0QT8ve.md
+2011472968392847755	2026-01-14	2026-06-06	2026-01-14-Ivan Leo-Jesus this was so good to read holy shit.md
+2011823480673624434	2026-01-15	2026-06-06	2026-01-15-Thomas H. Ptacek-I wrote a thing. httpst.coRihGdarYUn.md
+2012140932054106547	2026-01-16	2026-06-06	2026-01-16-vixhaℓ-httpst.co7BdtGHXTdF.md
+2012163754528575821	2026-01-16	2026-06-06	2026-01-16-Alec Helbling-I wrote an interactive article explainin.md
+2012378465664745795	2026-01-17	2026-06-06	2026-01-17-cogsec-httpst.coNscRA7sqBt.md
+2012420750855012428	2026-01-17	2026-06-06	2026-01-17-giyu_codes-Absolute banger for people like me that.md
+2012513021575245842	2026-01-17	2026-06-06	2026-01-17-Lucas Beyer (bl16)-Highly polished blogpost, reminiscent of.md
+2012701493258834229	2026-01-18	2026-06-06	2026-01-18-ℏεsam-if you think Dan Koe’s article was a mas.md
+2012837046323122333	2026-01-18	2026-06-06	2026-01-18-Armin Ronacher ⇌-Weekend thoughts on Gas Town, Beads, slo.md
+2013128703631606028	2026-01-19	2026-06-06	2026-01-19-Robert Laszczak-From the creators of Watermill (9.4k sta.md
+2013226024205680978	2026-01-19	2026-06-06	2026-01-19-Shikhar-Low-key websites I quietly rely on.md
+2013466276824523180	2026-01-20	2026-06-06	2026-01-20-matt palmer-httpst.com5XyoD4acm.md
+2013973868763865534	2026-01-21	2026-06-06	2026-01-21-ℏεsam-this is MoE and expert parallelism expla.md
+2014693311878177149	2026-01-23	2026-06-06	2026-01-23-Shivang Raina-Most AI chatbots break the moment you as.md
+2014917523263954990	2026-01-24	2026-06-06	2026-01-24-Mason Daugherty-httpst.cogFYW8vro3F.md
+2014920966972088763	2026-01-24	2026-06-06	2026-01-24-Harrison Chase-LangChain vs langgraph vs deepagents.md
+2014956078199648411	2026-01-24	2026-06-06	2026-01-24-spidey-what's the best aiml book  httpst.c.md
+2015032158537056767	2026-01-24	2026-06-06	2026-01-24-Nicholas Wilt-TensorCores broke the CUDA programming m.md
+2015073824799371370	2026-01-24	2026-06-06	2026-01-24-Nozz-httpst.coO5sBUVIUqr.md
+2015079798071296204	2026-01-24	2026-06-06	2026-01-24-Elliot Arledge-6 days..md
+2015110922159730971	2026-01-24	2026-06-06	2026-01-24-ℏεsam-TLDR; open source built a better version.md
+2015325604959379785	2026-01-25	2026-06-06	2026-01-25-vik-strongly recommend following.md
+2015368249593233591	2026-01-25	2026-06-06	2026-01-25-Abhishek Maiti-httpst.coux2TuSH4k5.md
+2015776051696418907	2026-01-26	2026-06-06	2026-01-26-vLLM-Nice work,.md
+2016039983430435304	2026-01-27	2026-06-06	2026-01-27-wangbin579-Accidentally wrote 500+ pages on Postgre.md
+2016137901722239336	2026-01-27	2026-06-06	2026-01-27-Paras Chopra-[1] A Definition of AGI.md
+2016384553472970995	2026-01-28	2026-06-06	2026-01-28-klöss-httpst.coNeOOd2YmoF.md
+2016551938951962823	2026-01-28	2026-06-06	2026-01-28-Shreyas Doshi-A Claude chat on discovering your superp.md
+2016783876836954258	2026-01-29	2026-06-06	2026-01-29-Aritra-God damn, the LinkedIn team can write!.md
+2016917091069075939	2026-01-29	2026-06-06	2026-01-29-am.will-This is genuinely one of the most well w.md
+2016960391893701089	2026-01-30	2026-06-06	2026-01-30-Anthropic-For more details on this research, see t.md
+2017378917674606702	2026-01-31	2026-06-06	2026-01-31-Nikunj Kothari-httpst.co8rQZjpu9sg.md
+2017599111990555128	2026-01-31	2026-06-06	2026-01-31-Pau Labarta Bajo-3) Audio transcription CLI.md
+2017662163540971756	2026-01-31	2026-06-06	2026-01-31-Bhanu Teja P-httpst.coV6XZfv5UYS.md
+2017662291987353681	2026-01-31	2026-06-06	2026-01-31-Bhanu Teja P-@openclaw httpst.coCKIArBHcrI.md
+2017824286489383315	2026-02-01	2026-06-06	2026-02-01-Boris Cherny-@EthanLipnik 👋 Early versions of Claude.md
+2018175906771300688	2026-02-02	2026-06-06	2026-02-02-Sami Khan-my first blog is up! ) httpst.co6QL.md
+2018195649410580932	2026-02-02	2026-06-06	2026-02-02-will brown-excellent writeup digging into RL traini.md
+2018410563358130382	2026-02-03	2026-06-06	2026-02-03-Tech with Mak-OpenClaw is bloated..md
+2018417226895028414	2026-02-03	2026-06-06	2026-02-03-Brett Adcock-Solve this in under 5 minutes and I’ll o.md
+2018638368272474243	2026-02-03	2026-06-06	2026-02-03-J Rosser-I made a Mech Interp cheat sheet.md
+2018766464933613871	2026-02-04	2026-06-06	2026-02-04-Daniel San-We saw exactly this in my previous start.md
+2019093499644440874	2026-02-04	2026-06-06	2026-02-04-Chao Huang-nanobot hits 5k stars in just 3 days! Th.md
+2019145173406830706	2026-02-05	2026-06-06	2026-02-05-Jay-there's no excuse to be unemployed, when.md
+2019148193813143992	2026-02-05	2026-06-06	2026-02-05-Ishan Goswami-Are you jobless.md
+2019239787245252902	2026-02-05	2026-06-06	2026-02-05-Zed A. Shaw, Writer-If you're stuck in Tutorial Hell then.md
+2019267854361874875	2026-02-05	2026-06-06	2026-02-05-Chris Fregly-Love you, @swyx ! Thank you for everythi.md
+2019477361557926281	2026-02-05	2026-06-06	2026-02-05-Karel-httpst.co61xQpTk6Ss.md
+2019478632532472017	2026-02-06	2026-06-06	2026-02-06-Aidan McLaughlin-we have an internal codex usage leaderbo.md
+2019496582698397945	2026-02-06	2026-06-06	2026-02-06-Anthropic-New Engineering blog We tasked Opus 4.6.md
+2019748462867144821	2026-02-06	2026-06-06	2026-02-06-Kimi Product-One prompt = A publication-ready researc.md
+2019772848340963371	2026-02-06	2026-06-06	2026-02-06-Aman Salykov-Link.md
+2020253597444043057	2026-02-08	2026-06-06	2026-02-08-Alex Feazelle-@justinskycak let’s see what the hype’s.md
+2020846025418916052	2026-02-09	2026-06-06	2026-02-09-Team9-httpst.comEwwHMqYhh.md
+2020865175654420506	2026-02-09	2026-06-06	2026-02-09-Ben Dicken-LSMs are fun because they combine a bunc.md
+2020906955166921116	2026-02-09	2026-06-06	2026-02-09-Justin Skycak-I wrote this textbook while teaching the.md
+2021594051686879472	2026-02-11	2026-06-06	2026-02-11-AVB-httpst.coYtrLOVW5nJ.md
+2021637918847381656	2026-02-11	2026-06-06	2026-02-11-OpenAI Developers-📣 Shipping software with Codex without.md
+2021638634739527773	2026-02-11	2026-06-06	2026-02-11-Z.ai-Introducing GLM-5 From Vibe Coding to A.md
+2021669868366598632	2026-02-12	2026-06-06	2026-02-12-Matthew Berman-I'm one of the most advanced users of Op.md
+2021692638143951252	2026-02-12	2026-06-06	2026-02-12-Zhuokai Zhao-This is a HUGE win for developers..md
+2021694437152157847	2026-02-12	2026-06-06	2026-02-12-Andrej Karpathy-New art project..md
+2021733850422956118	2026-02-12	2026-06-06	2026-02-12-V ✤-gg ez.md
+2021917497881244085	2026-02-12	2026-06-06	2026-02-12-Aarno-Here’s a few ideas + concepts to explore.md
+2021987310066446820	2026-02-12	2026-06-06	2026-02-12-Casper Hansen-welcome to the mistral interview process.md
+2022011925903667547	2026-02-12	2026-06-06	2026-02-12-Oliver Henry-httpst.coMg6IwpDnGK.md
+2022087160414056943	2026-02-13	2026-06-06	2026-02-13-jonathan liu-before i didn’t know why i would ever us.md
+2022175400093462661	2026-02-13	2026-06-06	2026-02-13-MiniMax (official)-httpst.coBm4U8qEp82.md
+2022214457792098473	2026-02-13	2026-06-06	2026-02-13-AVB-Don't just bookmark this..md
+2022252256247095615	2026-02-13	2026-06-06	2026-02-13-Prasenjit-Google launched a brand new AI tool..md
+2022294527768449385	2026-02-13	2026-06-06	2026-02-13-pulkit mittal-After multiple senior backend interviews.md
+2022719151710806488	2026-02-14	2026-06-06	2026-02-14-Mrinal-I am planning to drop a company wise bes.md
+2023109374676496519	2026-02-16	2026-06-06	2026-02-16-@levelsio-How did you guys fix persistent memory w.md
+2023151176758268349	2026-02-16	2026-06-06	2026-02-16-Daniel San-httpst.cohk8ThhSDTo.md
+2023291148580872429	2026-02-16	2026-06-06	2026-02-16-Michael Aubry-Fixed it. Two-tier memory.md
+2023365364844011810	2026-02-16	2026-06-06	2026-02-16-Mrinal-I really like to read engineering blogs.md
+2023421221744877903	2026-02-16	2026-06-06	2026-02-16-jordy-httpst.cozFf6OgdaHX.md
+2023451223589093426	2026-02-16	2026-06-06	2026-02-16-The Anti Job Board-most job boards show you roles after 10,.md
+2023452909883609111	2026-02-16	2026-06-06	2026-02-16-Ryan Carson-httpst.coc0jGiIrUke.md
+2023474491632865572	2026-02-17	2026-06-06	2026-02-17-Jacob Posel-httpst.coNzcYSXFwj3.md
+2023475024011706710	2026-02-17	2026-06-06	2026-02-17-parsa-httpst.coukPXSUeWHX.md
+2023522742516277321	2026-02-17	2026-06-06	2026-02-17-Ashot Gabrelyanov-I’ve been struggling with the OpenClaw s.md
+2023639296679247902	2026-02-17	2026-06-06	2026-02-17-ℏεsam-Woah can't believe he actually shared th.md
+2023713115649773762	2026-02-17	2026-06-06	2026-02-17-Ihtesham Ali-🚨BREAKING Someone compiled every CS co.md
+2023776478446436696	2026-02-17	2026-06-06	2026-02-17-Oliver Henry-httpst.co8FoiiD4X67.md
+2023781809687814550	2026-02-17	2026-06-06	2026-02-17-Marshall-He actually gave away the Larry skill 🤯.md
+2023843493765157235	2026-02-18	2026-06-06	2026-02-18-Matthew Berman-I've spent 2.54 BILLION tokens perfectin.md
+2023940030788452731	2026-02-18	2026-06-06	2026-02-18-Arnav Gupta-If you've still not yet started tinkerin.md
+2023957499183829467	2026-02-18	2026-06-06	2026-02-18-Heinrich-httpst.coXmYSO3mC8f.md
+2023986942300627132	2026-02-18	2026-06-06	2026-02-18-nader dabit-httpst.cosxs5oNb7QZ.md
+2023990222027915746	2026-02-18	2026-06-06	2026-02-18-Tech with Mak-I thought I was using OpenClaw well..md
+2023990375539491077	2026-02-18	2026-06-06	2026-02-18-nader dabit-Understanding the agent stack might be t.md
+2024103388204400820	2026-02-18	2026-06-06	2026-02-18-Ryan Carson-Wow, I guess 1.1 million of you found th.md
+2024153057840320849	2026-02-18	2026-06-06	2026-02-18-Yacine Mahdid-pro-tip you can fire up stardew on the s.md
+2024153627015688664	2026-02-18	2026-06-06	2026-02-18-Yacine Mahdid-very underrated technical deep learning.md
+2024154784350253487	2026-02-18	2026-06-06	2026-02-18-Abhishek Maiti-just a reminder, httpst.covKyfr2vIlN.md
+2024163105618424170	2026-02-18	2026-06-06	2026-02-18-ℏεsam-great article. there’s a huge untapped p.md
+2024203932709552352	2026-02-19	2026-06-06	2026-02-19-Alex Wa-new blog! What methodologies do labs use.md
+2024462409830924314	2026-02-19	2026-06-06	2026-02-19-Vedika Bhaia-Get hired in 24 hours..md
+2024561316573434160	2026-02-20	2026-06-06	2026-02-20-Ferenc Huszár-Caught up with my ex-student Euan Ong at.md
+2025027078194610359	2026-02-21	2026-06-06	2026-02-21-Yacine Mahdid-okay this is an awesome distillation of.md
+2025237601532121341	2026-02-21	2026-06-06	2026-02-21-Wildminder-llmfit. Useful tool that probes hardware.md
+2025286163641118915	2026-02-22	2026-06-06	2026-02-22-Muratcan Koylan-httpst.co7kZ0k7nbxI.md
+2025897509747650638	2026-02-23	2026-06-06	2026-02-23-Manthan Gupta-This is one of my most favourite article.md
+2025900312389939466	2026-02-23	2026-06-06	2026-02-23-Eira-httpst.coZBc42uEwQM.md
+2025990408514523517	2026-02-23	2026-06-06	2026-02-23-Simon Willison-I've published the first two chapters of.md
+2026297527843409933	2026-02-24	2026-06-06	2026-02-24-Inception-Mercury 2 is live..md
+2026610247562129420	2026-02-25	2026-06-06	2026-02-25-himanshu-on a side note, the founders of inceptio.md
+2027018464670491065	2026-02-26	2026-06-06	2026-02-26-Chris Blattman-4w ago I was a Claude Code skeptic. I'm.md
+2027389987444957625	2026-02-27	2026-06-06	2026-02-27-Zack Shapiro-httpst.coQVaE6niDY2.md
+2027715627515875540	2026-02-28	2026-06-06	2026-02-28-Alexander Doria-This is probably the scariest post so fa.md
+2028002338313470447	2026-03-01	2026-06-06	2026-03-01-Dhairya-BREAKING MIT just mass released their A.md
+2028135009098351074	2026-03-01	2026-06-06	2026-03-01-Peter Agboola-Anthropic has launched free courses to m.md
+2028316237986443547	2026-03-02	2026-06-06	2026-03-02-Silvi Rouskin-This is a very cool resource but the boo.md
+2028454139165118489	2026-03-02	2026-06-06	2026-03-02-Ihtesham Ali-Not just Anthropic..md
+2028508455368274159	2026-03-02	2026-06-06	2026-03-02-Raghu Kishore Vempati-I have taken one of the problems I used.md
+2028524908779802736	2026-03-02	2026-06-06	2026-03-02-Brian Roemmele-BOOM!.md
+2028734033119650130	2026-03-03	2026-06-06	2026-03-03-unst4bl3-the drama was because of this course btw.md
+2028742615630282900	2026-03-03	2026-06-06	2026-03-03-Matt Pocock-httpsgithub.commattpocockskillsblo.md
+2028762053050032461	2026-03-03	2026-06-06	2026-03-03-unst4bl3-@HimalayaGupta14 um chk this.md
+2028789486734152029	2026-03-03	2026-06-06	2026-03-03-Digi (Delusional)-httpst.coBS3Ir41WYH.md
+2028793756942549491	2026-03-03	2026-06-06	2026-03-03-Digi (Delusional)-Realising this is all i need to win fore.md
+2028794989069881465	2026-03-03	2026-06-06	2026-03-03-John Mai-I just implemented inference for Qwen3.5.md
+2028814227004395561	2026-03-03	2026-06-06	2026-03-03-sysls-httpst.cowBaKpAI5Vl.md
+2028841178381090941	2026-03-03	2026-06-06	2026-03-03-ℏεsam-this is such a well written article on h.md
+2028866729791660339	2026-03-03	2026-06-06	2026-03-03-Jean Kaddour-ML interview question What is happening.md
+2028955292025962534	2026-03-04	2026-06-06	2026-03-04-Kangwook Lee-httpst.co6beJPutjiG.md
+2028956112737775684	2026-03-04	2026-06-06	2026-03-04-Dimitris Papailiopoulos-Holy smokes. What “Investigating” is.md
+2029183954251841563	2026-03-04	2026-06-06	2026-03-04-Jeremy Nguyen-Want to start using Claude Code for acad.md
+2029212863433187641	2026-03-04	2026-06-06	2026-03-04-Fernando-If you're a software engineer who wants.md
+2029219763423986030	2026-03-04	2026-06-06	2026-03-04-Kilian Lieret-Bloated patches LM generated solutions.md
+2029239759428780116	2026-03-04	2026-06-06	2026-03-04-dotta 📎-We just open-sourced Paperclip the orch.md
+2029242249012494475	2026-03-04	2026-06-06	2026-03-04-Atharva-Bro just reverse engineered how Codex ac.md
+2029372736267805081	2026-03-05	2026-06-06	2026-03-05-Addy Osmani-Introducing the Google Workspace CLI.md
+2029390089768280542	2026-03-05	2026-06-06	2026-03-05-Arnav Gupta-Biggest unsolved problem is this. The LL.md
+2029420563832438837	2026-03-05	2026-06-06	2026-03-05-Aarno-Backend engineering that is essential fo.md
+2029542879702798755	2026-03-05	2026-06-06	2026-03-05-Arpit Bhayani-Here's something very fundamental to how.md
+2029555404750155820	2026-03-05	2026-06-06	2026-03-05-Rohit-RIP to n8n and Zapier agencies selling $.md
+2029660075774574660	2026-03-06	2026-06-06	2026-03-06-hoeem-httpst.cohuYMi70onK.md
+2029672507448643706	2026-03-06	2026-06-06	2026-03-06-Awni Hannun-I've been thinking a bit about continual.md
+2029673536709709836	2026-03-06	2026-06-06	2026-03-06-hoeem-realising this is all I ever need to cre.md
+2029699731539255640	2026-03-06	2026-06-06	2026-03-06-Jim Prosser-httpst.cok4zNnlABHU.md
+2029899328400109732	2026-03-06	2026-06-06	2026-03-06-Jayden ⛩️-I often don’t share this kind of thing b.md
+2029955035665420617	2026-03-06	2026-06-06	2026-03-06-Morgan-Every engineer in the world should read.md
+2029999626926076179	2026-03-07	2026-06-06	2026-03-07-Claude-We're launching Claude Community Ambassa.md
+2030074784894308770	2026-03-07	2026-06-06	2026-03-07-waterloo intern-httpst.coGRwnDpMSzA.md
+2030089465679728763	2026-03-07	2026-06-06	2026-03-07-Chintan Turakhia-Run this prompt frequently..md
+2030148762556149893	2026-03-07	2026-06-06	2026-03-07-AVB-This is a very high signal article right.md
+2030170215439552860	2026-03-07	2026-06-06	2026-03-07-mohit-httpst.couLqz88Ve0n.md
+2030206066349261276	2026-03-07	2026-06-06	2026-03-07-AVB-My timeline feels so blessed today. Full.md
+2030267008625873324	2026-03-07	2026-06-06	2026-03-07-darkzodchi-httpst.cokx4hKgCVSE.md
+2030308743078986013	2026-03-07	2026-06-06	2026-03-07-0xMarioNawfal-Most people have thousands of saved twee.md
+2030404732817187273	2026-03-08	2026-06-06	2026-03-08-Mr. Buzzoni-be random guy on the internet.md
+2030434516397891732	2026-03-08	2026-06-06	2026-03-08-God of Prompt-🚨 BREAKING An Anthropic hackathon winn.md
+2030445710269653165	2026-03-08	2026-06-06	2026-03-08-Yacine Mahdid-what a lovely piece by @kalomaze https.md
+2030452390345036030	2026-03-08	2026-06-06	2026-03-08-Chen Liang-@karpathy Very inspiring as always! We a.md
+2030542092221682168	2026-03-08	2026-06-06	2026-03-08-Suvash Sedhain-@neural_avb Besides 9-5, sth like this h.md
+2030544875104681990	2026-03-08	2026-06-06	2026-03-08-AVB-Yo check out this guy's blogs 🫡.md
+2030554880285585544	2026-03-08	2026-06-06	2026-03-08-Joël Niklaus-Introducing the Synthetic Data Playbook.md
+2030614728591167973	2026-03-08	2026-06-06	2026-03-08-Rimsha Bhardwaj-I accidentally discovered how to compres.md
+2030680849486668229	2026-03-08	2026-06-06	2026-03-08-GREG ISENBERG-i found a github repo that lets you spin.md
+2030716132093460742	2026-03-09	2026-06-06	2026-03-09-Mau Baron-httpst.cork9fLhpRO3.md
+2030719939620041208	2026-03-09	2026-06-06	2026-03-09-Yashveer-For researchers, professors, scientists,.md
+2030734419645075665	2026-03-09	2026-06-06	2026-03-09-Aman-Someone built httpst.cooipIfNWf2U a.md
+2030807267755294988	2026-03-09	2026-06-06	2026-03-09-Marshall-GUYS IM FREAKING OUT RIGHT NOW.md
+2030861350445129838	2026-03-09	2026-06-06	2026-03-09-Morgan-If you want to learn how one of the best.md
+2030896221213405393	2026-03-09	2026-06-06	2026-03-09-Salman  萨尔曼-Created close reading notebooks for almo.md
+2031051636068782402	2026-03-09	2026-06-06	2026-03-09-Jack Morris-httpst.coGDqHmIRxqe.md
+2031056001399693374	2026-03-09	2026-06-06	2026-03-09-aditya-just read a reddit post and a youtube br.md
+2031135152349524125	2026-03-10	2026-06-06	2026-03-10-Andrej Karpathy-Three days ago I left autoresearch tunin.md
+2031335926354374861	2026-03-10	2026-06-06	2026-03-10-naren.io-Seriously, the engineers these days find.md
+2031348213010084001	2026-03-10	2026-06-06	2026-03-10-Wálé Akínfadérìn-A colleague who recently went through a.md
+2031876535767220476	2026-03-12	2026-06-06	2026-03-12-Aditya Puranik-httpst.co6RMKbZwSZp.md
+2032065008603951187	2026-03-12	2026-06-06	2026-03-12-Vaibhav Adlakha-Your LLM already knows the answer. Why i.md
+2032070756440723737	2026-03-12	2026-06-06	2026-03-12-Raj Dabre-Really did not expect someone else would.md
+2032073585536176130	2026-03-12	2026-06-06	2026-03-12-Siva Reddy-LLM2Vec-Gen represents a major paradigm.md
+2032102134913908970	2026-03-12	2026-06-06	2026-03-12-vipli-just shipped rlm (recursive language mod.md
+2032146316730778004	2026-03-12	2026-06-06	2026-03-12-akira-httpst.coCudCkyWuRs.md
+2032198665515806953	2026-03-13	2026-06-06	2026-03-13-Hassan Hayat 🔥-Oh wow, this blog post is so unusually c.md
+2032251975887192415	2026-03-13	2026-06-06	2026-03-13-Mariya I. Vasileva-Currently a little obsessed with making.md
+2032376267220385794	2026-03-13	2026-06-06	2026-03-13-Simo Ryu-Bookmark this blog by @Simon_Vt and foll.md
+2032392546454794289	2026-03-13	2026-06-06	2026-03-13-Ronin-How to become AI engineer in next 6 mont.md
+2032415145419264149	2026-03-13	2026-06-06	2026-03-13-Christine Yip-If you're still doing autoresearch alone.md
+2032428077880582330	2026-03-13	2026-06-06	2026-03-13-Unsloth AI-We collaborated with @NVIDIA to teach yo.md
+2032464949952598152	2026-03-13	2026-06-06	2026-03-13-Manthan Gupta-httpst.coLeaTneJ9f5.md
+2032465080114438377	2026-03-13	2026-06-06	2026-03-13-Saksham-sensei.md
+2032483868603822402	2026-03-13	2026-06-06	2026-03-13-Phillip Isola-Sharing “Neural Thickets”. We find.md
+2032499066660438193	2026-03-13	2026-06-06	2026-03-13-Ihtesham Ali-A Stanford PhD student built a system th.md
+2032508829959868690	2026-03-13	2026-06-06	2026-03-13-Jay Scambler-Introducing autocontext a recursive sel.md
+2032562321210355929	2026-03-14	2026-06-06	2026-03-14-Andreas Kirsch-Every single time 😅.md
+2032564109791703167	2026-03-14	2026-06-06	2026-03-14-slash1s-Mind blown A Chinese quant college stud.md
+2032696950630252586	2026-03-14	2026-06-06	2026-03-14-Séb Krier-This is wild. httpst.cofA4oTX8fB9 ht.md
+2032744514096369752	2026-03-14	2026-06-06	2026-03-14-Victor M-Autoresearch make Qwen 0.5B better at c.md
+2032902929833931125	2026-03-15	2026-06-06	2026-03-15-Sunny R Gupta 🐰-🧵 If you’re in your early 20s, hungry,.md
+2033038170653405308	2026-03-15	2026-06-06	2026-03-15-Huaxiu Yao-Everyone's excited about Karpathy's auto.md
+2033060097468019011	2026-03-15	2026-06-06	2026-03-15-xjdr-httpst.coDerQs219M1.md
+2033076672241742184	2026-03-15	2026-06-06	2026-03-15-himanshu-based! my G @_xjdr just announced a coll.md
+2033087816687882362	2026-03-15	2026-06-06	2026-03-15-Arun 🌞-Tech guy in Australia adopts a rescue do.md
+2033119993273946420	2026-03-15	2026-06-06	2026-03-15-Victor M-The hugging face CLI is the cheat code f.md
+2033162393648513108	2026-03-15	2026-06-06	2026-03-15-Kartik-Wrote about how I built a text-to-speech.md
+2033167146302210058	2026-03-15	2026-06-06	2026-03-15-Sebastian Raschka-I (finally) put together a new LLM Archi.md
+2033184400452821131	2026-03-15	2026-06-06	2026-03-15-AshutoshShrivastava-AI has changed education completely and.md
+2033195648565104975	2026-03-15	2026-06-06	2026-03-15-slash1s-While the world doomscrolls 15-second Ti.md
+2033198345045336559	2026-03-15	2026-06-06	2026-03-15-hoeem-httpst.co4tchgZa4oC.md
+2033207210080424373	2026-03-15	2026-06-06	2026-03-15-Rohit-Anthropic locked this behind a partner p.md
+2033237829032333808	2026-03-15	2026-06-06	2026-03-15-Xinyu Yang-Academia is dying..md
+2033467851655512142	2026-03-16	2026-06-06	2026-03-16-张小珺 Xiaojun Zhang-和@sainingxie 一起挑战7小时播客！他刚和Yann LeCun踏上“世.md
+2033523617946820656	2026-03-16	2026-06-06	2026-03-16-elie-7 hours (yes, this is real) of interview.md
+2033562024651968657	2026-03-16	2026-06-06	2026-03-16-Okara-Today we're introducing the world's firs.md
+2033588201844040141	2026-03-16	2026-06-06	2026-03-16-Artem Zhutov-httpst.cojAdjHPrWIz.md
+2033658639051837480	2026-03-17	2026-06-06	2026-03-17-@iruletheworldmo-this is terrifying..md
+2033672320200368342	2026-03-17	2026-06-06	2026-03-17-Ethan Weber-I made a Claude Code skill that generate.md
+2033795124321521938	2026-03-17	2026-06-06	2026-03-17-Taarush Grover-Human accuracy on accent classification.md
+2034321411339391316	2026-03-18	2026-06-06	2026-03-18-Yuchen Jin-OpenAI just dropped a training challenge.md
+2034480461796229530	2026-03-19	2026-06-06	2026-03-19-invisible-OpenAI is giving away $1,000,000 in free.md
+2034540432743637261	2026-03-19	2026-06-06	2026-03-19-Alexey Grigorev-I collected 100+ GitHub repos with real.md
+2034653569706811782	2026-03-19	2026-06-06	2026-03-19-Pratyush Maini-If I had to compress my PhD into one ide.md
+2035257434365976671	2026-03-21	2026-06-06	2026-03-21-George from 🕹prodmgmt.world-httpst.coTHBioErFj7.md
+2035372716820218141	2026-03-21	2026-06-06	2026-03-21-Thariq-I put a lot of heart into my technical w.md
+2035700481033482688	2026-03-22	2026-06-06	2026-03-22-Sebastian Raschka-A visual guide to modern LLM attention v.md
+2035703546075926694	2026-03-22	2026-06-06	2026-03-22-AVB-Go check out this incredible blog guys..md
+2035951568944583136	2026-03-23	2026-06-06	2026-03-23-Christian-My PhD life I trained my brain to hold.md
+2035953517802766736	2026-03-23	2026-06-06	2026-03-23-Andrew Drozdov-Not so long ago, common interview qs wer.md
+2035962536474837019	2026-03-23	2026-06-06	2026-03-23-Zara Zhang-Introducing codebase to course, a skil.md
+2036533564158910740	2026-03-25	2026-06-06	2026-03-25-Google Research-Introducing TurboQuant Our new compress.md
+2036844409145512255	2026-03-25	2026-06-06	2026-03-25-ngrok-Quantization can make an LLM 4x smaller.md
+2036852399877362162	2026-03-25	2026-06-06	2026-03-25-AK-HF Papers is the biggest infra for AI ag.md
+2036900468056875332	2026-03-26	2026-06-06	2026-03-26-Advait Paliwal-I built Feynman, Claude Code for researc.md
+2037153848146399548	2026-03-26	2026-06-06	2026-03-26-Andrew Feldman-What is disaggregated inference.md
+2037182739695493399	2026-03-26	2026-06-06	2026-03-26-Cline-Introducing Cline Kanban A standalone a.md
+2037188879422292467	2026-03-26	2026-06-06	2026-03-26-Ara-Calling it now, This form factor of mult.md
+2037203679997018362	2026-03-26	2026-06-06	2026-03-26-Viv-httpst.coOBfaYhiqIs.md
+2037211424771235931	2026-03-26	2026-06-06	2026-03-26-Harrison Chase-if you want to learn how we think about.md
+2037499938574110770	2026-03-27	2026-06-06	2026-03-27-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-httpst.coXZAlAr9UDu.md
+2037621081771745388	2026-03-28	2026-06-06	2026-03-28-Matt Harrison-For my friends who are still using UV an.md
+2037709825824694417	2026-03-28	2026-06-06	2026-03-28-Liquidity Goblin-In an effort to try stop seeing so much.md
+2037760543029686452	2026-03-28	2026-06-06	2026-03-28-shawn-I made Claude Code and Codex talk to eac.md
+2037882673616592916	2026-03-28	2026-06-06	2026-03-28-Philipp Schmid-Task for the next 2h hours, read.md
+2037997507431616818	2026-03-29	2026-06-06	2026-03-29-omkaar-do others find it hard to do small-scale.md
+2038047502012968993	2026-03-29	2026-06-06	2026-03-29-Hugo Bowne-Anderson-Want to build a deep research agent with.md
+2038072288348938472	2026-03-29	2026-06-06	2026-03-29-Ivan Leo-Had a blast covering how to build agents.md
+2038094408306868247	2026-03-29	2026-06-06	2026-03-29-Arnav Gupta-httpst.co1kiGvZcPXp.md
+2038206680157073641	2026-03-29	2026-06-06	2026-03-29-Arnav Gupta-I'm not 100% happy with the quality of c.md
+2038245093707022688	2026-03-29	2026-06-06	2026-03-29-Shashwat Goel-Looking for unsaturateduncontaminated,.md
+2038355347061318075	2026-03-30	2026-06-06	2026-03-30-shyamal-building a private whatsapp group for se.md
+2038568851403628679	2026-03-30	2026-06-06	2026-03-30-Jędrzej Maczan-I built a tiny-vllm in C++ and CUDA.md
+2038670509768839458	2026-03-30	2026-06-06	2026-03-30-Vaibhav (VB) Srivastav-httpst.coII9ILcpPUX.md
+2038671858862583967	2026-03-30	2026-06-06	2026-03-30-Vaibhav (VB) Srivastav-Starting today you can use Codex in Clau.md
+2038863134543466990	2026-03-31	2026-06-06	2026-03-31-Will-httpst.coh7DeNI6Whq.md
+2038894956459290963	2026-03-31	2026-06-06	2026-03-31-Chaofan Shou-Claude code source code has been leaked.md
+2038896409915896119	2026-03-31	2026-06-06	2026-03-31-Bernhard Mueller-What if all of physics emerges from cons.md
+2038911973975601275	2026-03-31	2026-06-06	2026-03-31-V-I created documentation over Claude Code.md
+2038947267370254482	2026-03-31	2026-06-06	2026-03-31-Yuvraj Singh (smolhub.com)-So, I have been trying to reason tune a.md
+2039109862919905719	2026-04-01	2026-06-06	2026-04-01-Arnav Gupta-Once you install these extensions from @.md
+2039134467260862877	2026-04-01	2026-06-06	2026-04-01-Mario Zechner-don't try this at home, kids..md
+2039438255653806526	2026-04-02	2026-06-06	2026-04-02-Hawks-httpst.covIRWOhSYJE.md
+2039440364893827538	2026-04-02	2026-06-06	2026-04-02-hoeem-POV you spend $4000 on personal trainer.md
+2039449221850423451	2026-04-02	2026-06-06	2026-04-02-Simone Canc-bro literally shared how to promote apps.md
+2039723545165693068	2026-04-02	2026-06-06	2026-04-02-Archie Sengupta-httpst.coa5ADb33GXG.md
+2039787418870583603	2026-04-03	2026-06-06	2026-04-03-dax-why has no one vibed up really good loca.md
+2039822258940617132	2026-04-03	2026-06-06	2026-04-03-Kit Langton-I recommend looking into 𝚘𝚙𝚎𝚗𝚝𝚞𝚒.md
+2040000216456143002	2026-04-03	2026-06-06	2026-04-03-darkzodchi-httpst.co7TIGxBpQt5.md
+2040057475542696309	2026-04-03	2026-06-06	2026-04-03-pdawg-I made a Claude Code skill that turns an.md
+2040083405841568115	2026-04-03	2026-06-06	2026-04-03-Deedy-This is the best blog post on LLM infere.md
+2040103488714068245	2026-04-03	2026-06-06	2026-04-03-Ahmad-httpst.cosF6qq5uIXK.md
+2040294388098814412	2026-04-04	2026-06-06	2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md
+2040386595472416923	2026-04-04	2026-06-06	2026-04-04-pulkit mittal-So you say you are a software engineer..md
+2040535589771149379	2026-04-05	2026-06-06	2026-04-05-Andrew Farah-sharing my first open source project.md
+2040674342225449052	2026-04-05	2026-06-06	2026-04-05-Irrational Analysis-It's just money. It's made up..md
+2040740628213203420	2026-04-05	2026-06-06	2026-04-05-yashaswi.-httpst.coRabQJDdpij.md
+2040820834428658008	2026-04-05	2026-06-06	2026-04-05-ℏεsam-bro created an AI job search system for.md
+2041011743732928527	2026-04-06	2026-06-06	2026-04-06-Jino Rohit-understanding the vllm v1 engine in deta.md
+2041196025906418094	2026-04-06	2026-06-06	2026-04-06-hoeem-httpst.co2joqSuNU32.md
+2041212193862271216	2026-04-06	2026-06-06	2026-04-06-Ben Dicken-Merkle trees are everywhere.md
+2041230048821174333	2026-04-07	2026-06-06	2026-04-07-surya-wrote an article breaking down the math.md
+2041262302800814416	2026-04-07	2026-06-06	2026-04-07-Prince Canuma-@abhitwt @VibhuRevadi MLX is all you nee.md
+2041298608738206166	2026-04-07	2026-06-06	2026-04-07-Patrick C Toulme-httpst.coohjn9TXw7V.md
+2041436826406170880	2026-04-07	2026-06-06	2026-04-07-hoeem-when you become a millionaire in 1-3 yea.md
+2041479655035679163	2026-04-07	2026-06-06	2026-04-07-Ilija Lichkovski-httpst.co6knNaJYCxn.md
+2041548810804211936	2026-04-07	2026-06-06	2026-04-07-Rohit-httpst.coYtE6RMgCS5.md
+2041561726517440999	2026-04-07	2026-06-06	2026-04-07-Rohit-Anthropic's agent harness has a 823-line.md
+2042048921560871045	2026-04-09	2026-06-06	2026-04-09-Ben Dicken-Finally read through @samwhoo's blog o.md
+2042241063612502162	2026-04-09	2026-06-06	2026-04-09-Defileo-httpst.coXknL2qFBAP.md
+2042279927517708374	2026-04-09	2026-06-06	2026-04-09-10x'er-If you’re preparing for interviews or lo.md
+2042330089329922390	2026-04-10	2026-06-06	2026-04-10-Tinker-First, to get you started, we've created.md
+2042342164022378502	2026-04-10	2026-06-06	2026-04-10-Brydon Eastman-I know it's self serving to say, but man.md
+2042636609858719954	2026-04-10	2026-06-06	2026-04-10-elie-some that i like.md
+2042806466692936056	2026-04-11	2026-06-06	2026-04-11-Arpit Bhayani-Folks, I am making my Redis Internals co.md
+2042952545514008864	2026-04-11	2026-06-06	2026-04-11-Bober_smart-httpst.coQeY8qtjiR7 Obsidian → creat.md
+2042975993217032453	2026-04-11	2026-06-06	2026-04-11-Asimov-httpst.corBAI6r4I6k.md
+2042978500567609738	2026-04-11	2026-06-06	2026-04-11-Harrison Chase-httpst.coaZnKZ1SVXB.md
+2042993572459528558	2026-04-11	2026-06-06	2026-04-11-Shikamaru-Life when you just received a PPO from a.md
+2043041504109957312	2026-04-12	2026-06-06	2026-04-12-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-Just finished reading this blog on agent.md
+2043694668681228319	2026-04-13	2026-06-06	2026-04-13-Jaydev-I have been writing a small series on LL.md
+2043864963349934253	2026-04-14	2026-06-06	2026-04-14-Vaibhav Upreti-Engineers in 2026 still grepping logs at.md
+2043915744942141876	2026-04-14	2026-06-06	2026-04-14-Akshay Shinde-90% of Go interviews are just these 7 co.md
+2044040129359298668	2026-04-14	2026-06-06	2026-04-14-huangserva-🐮太喜欢了！这个架构图质量太高了！配色也很好.md
+2044106314612408437	2026-04-14	2026-06-06	2026-04-14-kwindla-Sub-agents in (latent) space!.md
+2044190761609244986	2026-04-15	2026-06-06	2026-04-15-Teknium 🪽-This skill is now built in to Hermes!.md
+2044269097647779990	2026-04-15	2026-06-06	2026-04-15-Shaw (spiritacc)-The quality of your vibecoded slop is ho.md
+2044277884777574565	2026-04-15	2026-06-06	2026-04-15-Nikunj Kothari-Every time I see a tweet saying “I can v.md
+2044310041847636033	2026-04-15	2026-06-06	2026-04-15-0xSero-This works..md
+2044340849975390497	2026-04-15	2026-06-06	2026-04-15-Varshini-made a list of places around bengaluru….md
+2044393786730778836	2026-04-15	2026-06-06	2026-04-15-Lossfunk-🚨 Submissions are now open for the Conf.md
+2044394643782328462	2026-04-15	2026-06-06	2026-04-15-Paras Chopra-Today we open submissions for the Confer.md
+2044405198576357753	2026-04-15	2026-06-06	2026-04-15-Nirant-httpst.coODxAD14S7w.md
+2044453102703841645	2026-04-15	2026-06-06	2026-04-15-Avid-httpst.coL1Ps6Jq3su.md
+2044462083010662771	2026-04-15	2026-06-06	2026-04-15-Adam Mainz-httpst.cod5ThKLt1gf.md
+2044465547337994631	2026-04-15	2026-06-06	2026-04-15-Adam Mainz-data flows through the grid like water.md
+2044485476573212777	2026-04-16	2026-06-06	2026-04-16-Piotr Mazurek-deepdive into the economics of DeepSeek.md
+2044650862195376357	2026-04-16	2026-06-06	2026-04-16-Vuk Rosić 武克-Triton GPU Programming From Scratch - Tu.md
+2044797580408946914	2026-04-16	2026-06-06	2026-04-16-Kian Kyars-I've been working on a mini-book on RLVR.md
+2044804854020006223	2026-04-16	2026-06-06	2026-04-16-Adam Mainz-httpst.cogppuN3xKjn.md
+2044851768732070027	2026-04-17	2026-06-06	2026-04-17-λux-if you’re just getting started with RLVR.md
+2045041696778440973	2026-04-17	2026-06-06	2026-04-17-Charly Wargnier-🚨 This is absolute GOLD..md
+2045182738576072762	2026-04-17	2026-06-06	2026-04-17-Florian Brand-Mythos is a neurosymbolic RNN! 😳.md
+2045198126705963424	2026-04-17	2026-06-06	2026-04-17-Adam Mainz-How did this not blow up Goldmine 💎💎.md
+2045215809765626001	2026-04-18	2026-06-06	2026-04-18-Aadi Kulshrestha-I trained a 12M parameter LLM on my own.md
+2045365552848482680	2026-04-18	2026-06-06	2026-04-18-Xiuyu Li-httpst.co17EeyMo5OI.md
+2045442538384081390	2026-04-18	2026-06-06	2026-04-18-Vyom-bookmark this!!!.md
+2045459868765782120	2026-04-18	2026-06-06	2026-04-18-Rocky-httpst.coArEE8N2HFy.md
+2045488955227836602	2026-04-18	2026-06-06	2026-04-18-Hamza Elshafie-Such a high signal post!! Really enjoyed.md
+2045524670414491686	2026-04-18	2026-06-06	2026-04-18-Sam Hogan-RLMs pretty much solved context btw.md
+2045754695541731691	2026-04-19	2026-06-06	2026-04-19-Asimov-POV You had no idea where to start in h.md
+2045804022506852435	2026-04-19	2026-06-06	2026-04-19-@iruletheworldmo-a masterclass in coding agents from the.md
+2045859051070951541	2026-04-19	2026-06-06	2026-04-19-Gaurav Chaudhary-@asishcodes Website link httpst.colT.md
+2045922122078319093	2026-04-19	2026-06-06	2026-04-19-Esteban-left my pi-autoresearch all night long.md
+2046036764872376511	2026-04-20	2026-06-06	2026-04-20-andy-httpst.coY9hzilhfWC.md
+2046042105538302020	2026-04-20	2026-06-06	2026-04-20-Adam Mainz-Absolutely beautiful piece of work and e.md
+2046089723698086121	2026-04-20	2026-06-06	2026-04-20-Ajay Bhakar-🚨HACKATHON ALERT🚨.md
+2046212062045782429	2026-04-20	2026-06-06	2026-04-20-prthamesh-httpst.cogMz9jOgwPR.md
+2046224197672984824	2026-04-20	2026-06-06	2026-04-20-Junghwan NA-httpst.coGm65c4uxGj.md
+2046240194999755153	2026-04-20	2026-06-06	2026-04-20-Raymond Weitekamp-httpst.coIKBD5ajeIb.md
+2046240203480936608	2026-04-20	2026-06-06	2026-04-20-Evan Luthra-The Head of Claude Code at Anthropic sai.md
+2046266374948069387	2026-04-20	2026-06-06	2026-04-20-Sigrid Jin 🌈🙏-the guy who got mass-merged by kubernete.md
+2046276368074428440	2026-04-20	2026-06-06	2026-04-20-AVB-Damn this guy really wrote out this insa.md
+2046314664062312664	2026-04-21	2026-06-06	2026-04-21-spacy-very cool writeup on applying RLM and DS.md
+2046315020171030545	2026-04-21	2026-06-06	2026-04-21-Caleb Eom-Inference is hard...md
+2046380360850706938	2026-04-21	2026-06-06	2026-04-21-Reese Chong-I added KV caching and INT8 KV quantizat.md
+2046543093856412100	2026-04-21	2026-06-06	2026-04-21-Aksel-Introducing ml-intern, the agent that ju.md
+2046558772869652599	2026-04-21	2026-06-06	2026-04-21-Puneet Patwari-I have 12 years of experience and workin.md
+2046567126597861566	2026-04-21	2026-06-06	2026-04-21-Paul Iusztin-Every day, 100+ people ask me, How can.md
+2046592125740142903	2026-04-21	2026-06-06	2026-04-21-vLLM-🎉 We just shipped a major redesign of h.md
+2046621841146671456	2026-04-21	2026-06-06	2026-04-21-Google Gemma-What does it take to run 3, 5, or even 1.md
+2046848317221408959	2026-04-22	2026-06-06	2026-04-22-Jo Kristian Bergum-You know me as the BM25 guy, but embeddi.md
+2047019938339340602	2026-04-22	2026-06-06	2026-04-22-Michael Y. Li-Can a language model learn, end-to-end,.md
+2047035522107765012	2026-04-23	2026-06-06	2026-04-23-davinci-this article provides a very intuitive a.md
+2047060073894281477	2026-04-23	2026-06-06	2026-04-23-Thoughtful-Model shaping is still a craft of a few..md
+2047276001122812165	2026-04-23	2026-06-06	2026-04-23-Men's Aesthetic-You are bored because you are not doing.md
+2047332440025321796	2026-04-23	2026-06-06	2026-04-23-Aksel-This is crazy. ml-intern just passed the.md
+2047342950099878351	2026-04-23	2026-06-06	2026-04-23-Carlos Miguel Patiño-ml-intern wouldn’t be a proper HF intern.md
+2047383200348221632	2026-04-24	2026-06-06	2026-04-24-Cua-We're open-sourcing Cua Driver - our new.md
+2047399377174429946	2026-04-24	2026-06-06	2026-04-24-Lakshya A Agrawal-Thrilled to present GEPA as an Oral Talk.md
+2047439059874652644	2026-04-24	2026-06-06	2026-04-24-banteg-@alxfazio plugging the best reversing to.md
+2047854666374070322	2026-04-25	2026-06-06	2026-04-25-Sigrid Jin 🌈🙏-httpst.coNECKQimZSC.md
+2047856199174070407	2026-04-25	2026-06-06	2026-04-25-Sigrid Jin 🌈🙏-i just spent yesterday deploying locally.md
+2048426035541135437	2026-04-26	2026-06-06	2026-04-26-Linus ✦ Ekenstam-You must try this..md
+2048556328210297025	2026-04-27	2026-06-06	2026-04-27-James Camp 🛠,🛠-$100k MRR waiting someone here who is wi.md
+2048659174859723127	2026-04-27	2026-06-06	2026-04-27-Jahir Sheikh-As an AI Infrastructure Engineer..md
+2048802002877251600	2026-04-27	2026-06-06	2026-04-27-Quarq-httpst.coKp9lIJHsGn.md
+2049263264249368906	2026-04-29	2026-06-06	2026-04-29-Rishabh Agarwal-I gave a talk at ICLR 2026 about how we.md
+2049526006558450099	2026-04-29	2026-06-06	2026-04-29-Lakshya A Agrawal-Excited to share that my ICLR 2026 Oral.md
+2049572011555406325	2026-04-30	2026-06-06	2026-04-30-Stéphane - smo-I recommend you devour Matt Pocock morni.md
+2050038277454143918	2026-05-01	2026-06-06	2026-05-01-will brown-httpst.cogCIFKAjB0Z.md
+2050106417571385646	2026-05-01	2026-06-06	2026-05-01-Pau Labarta Bajo-Advice for AI engineers 💡.md
+2050237093826482466	2026-05-01	2026-06-06	2026-05-01-Jino Rohit-all simons are cracked af httpst.co0.md
+2050454027897540635	2026-05-02	2026-06-06	2026-05-02-Mrinal-A great read on ML model infrastructure.md
+2050456385478066438	2026-05-02	2026-06-06	2026-05-02-Vidit Ostwal-Another must-read by @willccbb 🧵.md
+2050560165800181836	2026-05-02	2026-06-06	2026-05-02-Tom Turney-httpst.coGLNKxXaZLM.md
+2050569009079427212	2026-05-02	2026-06-06	2026-05-02-Lotto-Lots of good info in here.md
+2050569445781979191	2026-05-02	2026-06-06	2026-05-02-wh-Excellent blog covering the recent post.md
+2050627285137449133	2026-05-02	2026-06-06	2026-05-02-Matej Sirovatka-Looking for gems to readwatch, highly t.md
+2050771431609569453	2026-05-03	2026-06-06	2026-05-03-arnav sonavane-aiming for 5 research topics for the upc.md
+2050855420911321407	2026-05-03	2026-06-06	2026-05-03-Avi Chawla-The most comprehensive RL overview I've.md
+2050941458614751327	2026-05-03	2026-06-06	2026-05-03-Akshay 🚀-httpst.coHmshZxOClU.md
+2050990163078402407	2026-05-03	2026-06-06	2026-05-03-Roan-Anthropic pays $750,000+ a year for engi.md
+2051219084092506144	2026-05-04	2026-06-06	2026-05-04-timbidefi-httpst.cos7LhfL22CP.md
+2051396124649398551	2026-05-05	2026-06-06	2026-05-05-Leonie-Spent the weekend crossing one thing off.md
+2051422553197985821	2026-05-05	2026-06-06	2026-05-05-Shaivi-We applied to @ycombinator 13 hours late.md
+2051642096021332100	2026-05-05	2026-06-06	2026-05-05-Shaivi-while I have yall here - we’re hiring en.md
+2051660068471603352	2026-05-05	2026-06-06	2026-05-05-Adithya S K-Excited to release the Ultimate guide to.md
+2051674951602594002	2026-05-05	2026-06-06	2026-05-05-Francesco Sacco-Just wrote a new high quality blog post.md
+2051709895649726574	2026-05-05	2026-06-06	2026-05-05-Yoeven-We open sourced Postgres LLM.md
+2051747188787523825	2026-05-06	2026-06-06	2026-05-06-Blaze-This Chinese guy created agents in Claud.md
+2051882947758993815	2026-05-06	2026-06-06	2026-05-06-Gauri Gupta-httpst.cocPJILNMC2l.md
+2051883211085721757	2026-05-06	2026-06-06	2026-05-06-Gauri Gupta-Reposting my notes I published a while a.md
+2052406458374144049	2026-05-07	2026-06-06	2026-05-07-Jino Rohit-eleutherAI has a performance reading gro.md
+2052515615768813634	2026-05-08	2026-06-06	2026-05-08-David Boskovic-if software is spec, what if we got AI t.md
+2052619215270715433	2026-05-08	2026-06-06	2026-05-08-Anna Z-httpst.cozMaWhfAHen.md
+2052633408703213720	2026-05-08	2026-06-06	2026-05-08-tetsuo-Forty minutes of whiteboard. The full tr.md
+2052812382137971115	2026-05-08	2026-06-06	2026-05-08-Sarah Fong-Technical writing completely changed my.md
+2052998537344856459	2026-05-09	2026-06-06	2026-05-09-Garry Tan-Personal software is coming.md
+2053086154388308416	2026-05-09	2026-06-06	2026-05-09-Rohit Ghumare-I loved this spec, so re-designed https.md
+2053142332539822378	2026-05-09	2026-06-06	2026-05-09-Dishant Miyani-what a great fckin resource httpst.co.md
+2053217139369095252	2026-05-10	2026-06-06	2026-05-10-Michael Guo-httpst.corlHwvna8d5.md
+2053229425555050734	2026-05-10	2026-06-06	2026-05-10-Michael Guo-If you understand these terms in the art.md
+2054089618124116440	2026-05-12	2026-06-06	2026-05-12-harrrshall-I built an open-source Hinglish TTS that.md
+2054100147546837154	2026-05-12	2026-06-06	2026-05-12-Amit Shekhar-httpst.co7naHTlcbaI.md
+2054254402173854137	2026-05-12	2026-06-06	2026-05-12-Dishant Miyani-another gem of a resource to learn harne.md
+2054376931357819285	2026-05-13	2026-06-06	2026-05-13-Tom Dörr-Learning guide for GPU performance engin.md
+2054414165079667082	2026-05-13	2026-06-06	2026-05-13-Harsh-I built the most complete ML Engineer ro.md
+2054430580486349161	2026-05-13	2026-06-06	2026-05-13-rajan agarwal-planning to deep dive OPD, seems like a.md
+2054558351116447861	2026-05-13	2026-06-06	2026-05-13-Adithya S K-[Must Read].md
+2054564519280804028	2026-05-13	2026-06-06	2026-05-13-Akshay 🚀-httpst.coExoyd8tB0d.md
+2054633833417580955	2026-05-14	2026-06-06	2026-05-14-Chao Ma-Efficient AI Lecture 13 LLM Deployment.md
+2054991798519656789	2026-05-14	2026-06-06	2026-05-14-self.dll-httpst.coJteBcy1nzt.md
+2055293570119065875	2026-05-15	2026-06-06	2026-05-15-Maxime Rivest 🧙‍♂️🦙🐧-httpst.co7CEdeQqEpK.md
+2055612993455755771	2026-05-16	2026-06-06	2026-05-16-Abhinav Upadhyay-Before jumping into books like DDIA or D.md
+2055625040897737174	2026-05-16	2026-06-06	2026-05-16-𝗿𝗮𝗺𝗮𝗸𝗿𝘂𝘀𝗵𝗻𝗮— 𝗲𝗮𝗰𝗰-A really nice talk about how memory and.md
+2055887618303570151	2026-05-17	2026-06-06	2026-05-17-Vaishnavi-This is the best site on the internet to.md
+2056279078555328672	2026-05-18	2026-06-06	2026-05-18-Avi Chawla-httpst.cok1byZNCDbQ.md
+2056279606299386218	2026-05-18	2026-06-06	2026-05-18-Daily Dose of Data Science-Finally, Python 3.14 lets you disable GI.md
+2056352000376508905	2026-05-18	2026-06-06	2026-05-18-pulkit mittal-After working at HFT and complex Fintech.md
+2056377707819421873	2026-05-18	2026-06-06	2026-05-18-CJ Zafir-Codex 5.5 use cases I found so far.md
+2056383124829872466	2026-05-18	2026-06-06	2026-05-18-Vlad Feinberg-How to land a job at a frontier lab.md
+2056396109183164696	2026-05-18	2026-06-06	2026-05-18-Anish Athalye-@MIT_CSAIL @AnthropicAI The full lecture.md
+2056399847553409301	2026-05-18	2026-06-06	2026-05-18-Cameron R. Wolfe, Ph.D.-I just published a detailed guide on eva.md
+2056404446121251150	2026-05-18	2026-06-06	2026-05-18-Yi Lu-Claude Code can now self-improve with th.md
+2056406211369541947	2026-05-18	2026-06-06	2026-05-18-Rosmine-I fixed why LLMs write so poorly, and I.md
+2056436700453490919	2026-05-18	2026-06-06	2026-05-18-Samira Khan-How to land a job at a frontier lab.md
+2056509888566906987	2026-05-19	2026-06-06	2026-05-19-Mrinal-everything leads to mathematics tbh.md
+2056964265777697103	2026-05-20	2026-06-06	2026-05-20-Jino Rohit-very cool read for llm quantization http.md
+2057147854188364072	2026-05-20	2026-06-06	2026-05-20-Mrinal-imo these are still the best blogs on li.md
+2057216685040443743	2026-05-21	2026-06-06	2026-05-21-Z.ai-httpst.cojaOMnP7Yud.md
+2057396108809081289	2026-05-21	2026-06-06	2026-05-21-self.dll-karpathy's CLAUDE.md hit #1 on github tr.md
+2057410759236386866	2026-05-21	2026-06-06	2026-05-21-aditya-“design a RAG pipeline for 10M docs with.md
+2057455304745623936	2026-05-21	2026-06-06	2026-05-21-Jino Rohit-the jax scaling book is elite. i solved.md
+2057510791159406856	2026-05-21	2026-06-06	2026-05-21-Hamza Elshafie-New in-depth blog post Dissecting Thun.md
+2057712855441400231	2026-05-22	2026-06-06	2026-05-22-Florian Brand-i'll be talking about llm benchmarks, th.md
+2057886710810513704	2026-05-22	2026-06-06	2026-05-22-Raytar-I was definitely the first prompt engin.md
+2058032420868481425	2026-05-23	2026-06-06	2026-05-23-Mrinal-I was scrolling around github repositori.md
+2058086754025136494	2026-05-23	2026-06-06	2026-05-23-Amit Shekhar-httpst.coNqwRD0HP7N.md
+2058618836304244740	2026-05-25	2026-06-06	2026-05-25-Nathan Lambert-I heard people needed clarification that.md
+2058745340895870985	2026-05-25	2026-06-06	2026-05-25-Ahmad-httpst.cokTk2deCu7w.md
+2058822625229451601	2026-05-25	2026-06-06	2026-05-25-Raytar-he tested 5760 architectures at Google f.md
+2058830504280138049	2026-05-25	2026-06-06	2026-05-25-Newrose M Paul-@max_spero_ You might find this interest.md
+2058917897590673525	2026-05-25	2026-06-06	2026-05-25-Peter Steinberger-Folks when you write skills, ask your a.md
+2058926153721872610	2026-05-25	2026-06-06	2026-05-25-Amit Shekhar-Keep Learning.md
+2058943549521985892	2026-05-25	2026-06-06	2026-05-25-Yacine Mahdid-if you are interested in learning about.md
+2058980556524704220	2026-05-26	2026-06-06	2026-05-26-witcheer-httpst.co4oR4pVnFlD.md
+2059288736580694471	2026-05-26	2026-06-06	2026-05-26-George from prodmgmt.world-some new and old ways I'm exploring for.md
+2059352232001429703	2026-05-27	2026-06-06	2026-05-27-Harnoor Singh-httpst.coEamM0EISBe.md
+2060406977357070522	2026-05-29	2026-06-06	2026-05-29-Aparna Dhinakaran-httpst.coCXxFy1lzzF.md
+2060738221756326003	2026-05-30	2026-06-06	2026-05-30-AVB-Repo.md
+2061086049326256356	2026-05-31	2026-06-06	2026-05-31-Machina-this is the Hermes setup top 1% operator.md
+2061281617818079449	2026-06-01	2026-06-06	2026-06-01-Jimmy Heaters-new grads often ask me what they should.md
+2061432825572700575	2026-06-01	2026-06-06	2026-06-01-Dan Kornas-Stop learning AI from random bookmarks..md
+2061476381142446480	2026-06-01	2026-06-06	2026-06-01-Rohan Paul-A 178 page survey study for refreshing m.md
+2061481910157885503	2026-06-01	2026-06-06	2026-06-01-Arpit Bhayani-curious what are some AI system design.md
+2061545633560010826	2026-06-02	2026-06-06	2026-06-02-Thariq-been asking others at Anthropic how they.md
+2061714516014960790	2026-06-02	2026-06-06	2026-06-02-beamnxw .-THIS 19-YEAR-OLD BUILT A RESEARCH SYSTEM.md
+2061747253144957022	2026-06-02	2026-06-06	2026-06-02-0xSero-The 1 thing I recommend everybody read w.md
+2061755487679594996	2026-06-02	2026-06-06	2026-06-02-juggernaut-some things i am reading this week out o.md
+2061877533885473181	2026-06-02	2026-06-06	2026-06-02-Matt Van Horn-Bookmark.md
+2062148190392979551	2026-06-03	2026-06-06	2026-06-03-h100envy-Bookmark.md
+2062586118797730108	2026-06-04	2026-06-06	2026-06-04-Alejandro AO-I just recorded a deep dive into Pi's ar.md
+2062775550666736006	2026-06-05	2026-06-06	2026-06-05-Maanas Tyagi-Want to work in a Frontier Lab.md
+2062804416521289877	2026-06-05	2026-06-06	2026-06-05-Hung Vinh-It's a crime that this repo only has und.md
+2062810496667996264	2026-06-05	2026-06-06	2026-06-05-Ratif-Hi Soham,.md
+2062865983459475830	2026-06-05	2026-06-06	2026-06-05-Markus J. Buehler-We've made a breakthrough in self-evolvi.md
+2062978329397829936	2026-06-06	2026-06-06	2026-06-06-Mau Baron-Bookmark.md
+2063142935798145429	2026-06-06	2026-06-06	2026-06-06-How To AI-Claude Code can now run an entire PhD-le.md
