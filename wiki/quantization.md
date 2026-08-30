@@ -3,9 +3,9 @@
 
 **Summary**: How LLM weights and activations are stored at lower numerical precision (INT8, 4-bit, FP8/NVFP4) to shrink models and speed up inference, covering formats (GGUF, AWQ, GPTQ, EXL2), the bitsandbytes/llama.cpp tooling ecosystem, KV-cache compression, and quantization-aware training.
 
-**Sources**: 2025-05-09-pdawg-Here you go —.md, 2025-06-18-Saurabh Kumar-A very good starter on weight quantizati.md, 2025-06-18-neural nets.-what are some good resources for quantiz.md, 2025-07-06-pdawg-Some very interesting blogs I read past.md, 2026-02-21-Wildminder-llmfit. Useful tool that probes hardware.md, 2026-03-07-AVB-This is a very high signal article right.md, 2026-03-25-Google Research-Introducing TurboQuant Our new compress.md, 2026-03-25-ngrok-Quantization can make an LLM 4x smaller.md, 2026-04-07-surya-wrote an article breaking down the math.md, 2026-04-09-Ben Dicken-Finally read through @samwhoo's blog o.md, 2026-04-13-Jaydev-I have been writing a small series on LL.md, 2026-04-21-Caleb Eom-Inference is hard...md, 2026-04-21-Reese Chong-I added KV caching and INT8 KV quantizat.md, 2026-05-10-Michael Guo-If you understand these terms in the art.md, 2026-05-14-Chao Ma-Efficient AI Lecture 13 LLM Deployment.md, 2026-05-20-Jino Rohit-very cool read for llm quantization http.md
+**Sources**: 2025-05-09-pdawg-Here you go —.md, 2025-06-18-Saurabh Kumar-A very good starter on weight quantizati.md, 2025-06-18-neural nets.-what are some good resources for quantiz.md, 2025-07-06-pdawg-Some very interesting blogs I read past.md, 2026-02-21-Wildminder-llmfit. Useful tool that probes hardware.md, 2026-03-07-AVB-This is a very high signal article right.md, 2026-03-25-Google Research-Introducing TurboQuant Our new compress.md, 2026-03-25-ngrok-Quantization can make an LLM 4x smaller.md, 2026-04-07-surya-wrote an article breaking down the math.md, 2026-04-09-Ben Dicken-Finally read through @samwhoo's blog o.md, 2026-04-13-Jaydev-I have been writing a small series on LL.md, 2026-04-21-Caleb Eom-Inference is hard...md, 2026-04-21-Reese Chong-I added KV caching and INT8 KV quantizat.md, 2026-05-10-Michael Guo-If you understand these terms in the art.md, 2026-05-14-Chao Ma-Efficient AI Lecture 13 LLM Deployment.md, 2026-05-20-Jino Rohit-very cool read for llm quantization http.md, 2026-06-27-Arkadii-Three main ways to do FP8 in LLM pretrai.md
 
-**Last updated**: 2026-06-06
+**Last updated**: 2026-06-15
 
 ---
 
@@ -46,6 +46,8 @@ Google Research's **TurboQuant** (March 2026) is a dedicated KV-cache compressio
 ## Quantization-aware training and distillation
 
 Most methods above are *post-training* quantization (PTQ) — applied after the model is trained. The alternative is folding low precision into training itself. AVB flags an article on **quantization-aware distillation training** as a must-read, combining quantization with knowledge [[distillation]] so a smaller/lower-precision student recovers quality lost to rounding (source: 2026-03-07-AVB-This is a very high signal article right.md). This connects quantization to [[fine-tuning]] and [[parameter-efficient-tuning]] — e.g. QLoRA-style workflows that fine-tune on top of a quantized base — though the sources here name the distillation angle specifically rather than QLoRA.
+
+Low precision can also be pushed into pretraining itself. There are three main ways to do **FP8 in pretraining**, differing chiefly in how the scale is attached to the tensor: **per-tensor**, **blockwise**, and **MXFP8** (source: 2026-06-27-Arkadii-Three main ways to do FP8 in LLM pretrai.md). Pretraining has extra structure that inference lacks: each layer's forward + backward involves three matmuls (Fprop, Dgrad, Wgrad) across three tensor roles (weights, activations, gradients), so a scaling choice interacts with all of them at once — making FP8 pretraining considerably more delicate than post-training weight quantization (source: 2026-06-27-Arkadii-Three main ways to do FP8 in LLM pretrai.md). See [[distributed-training-and-systems]] for the training-systems context.
 
 ## Tooling and the local-LLM ecosystem
 

@@ -3,9 +3,9 @@
 
 **Summary**: How model capability scales with compute, data, and parameters — and the practical bottlenecks (chips, capital, parallelism) that govern whether you can actually buy that scale. Covers the predictability of scaling, the four-bottlenecks framework, and how scaling has extended from pretraining into RL.
 
-**Sources**: 2025-08-03-clem 🤗-Every tech company can and should train.md, 2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md, 2025-10-20-Chanwoo Park-httpshowtoscalenn.github.io.md, 2026-04-29-Rishabh Agarwal-I gave a talk at ICLR 2026 about how we.md
+**Sources**: 2025-08-03-clem 🤗-Every tech company can and should train.md, 2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md, 2025-10-20-Chanwoo Park-httpshowtoscalenn.github.io.md, 2026-04-29-Rishabh Agarwal-I gave a talk at ICLR 2026 about how we.md, 2026-06-26-Lilian Weng-A super long overdue (3+ years) post on.md
 
-**Last updated**: 2026-06-06
+**Last updated**: 2026-06-15
 
 ---
 
@@ -14,6 +14,8 @@ Scaling laws are the empirical observation that model loss (and downstream capab
 ## Scaling is predictable — and that predictability is the whole game
 
 The Stanford CS153 Systems Week 1 lecture frames the central claim: scaling behavior is *predictable*, which is precisely why frontier labs justify enormous capital expenditure (source: 2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md). If you can extrapolate a loss curve from small runs to large ones, you can de-risk a multi-billion-dollar training run before you commit to it. The lecture's outline explicitly calls out "Scaling Predictability Explained" alongside "Empirical Proof Matters" — the point being that scaling laws are an empirical, measured phenomenon, not a theoretical guarantee (source: 2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md).
+
+The practical payoff of that predictability is **compute allocation**. Lilian Weng's long-form post frames scaling laws as a way to reason about the optimal split of a fixed compute budget between data and model size *before* committing to a large run, when compute is expensive (source: 2026-06-26-Lilian Weng-A super long overdue (3+ years) post on.md). It covers what scaling laws predict, how compute-optimal allocation works, **why Kaplan et al. and Chinchilla disagree** (the two canonical papers reach different token-to-parameter conclusions), and how data limits plus curve-fitting details make extrapolation tricky (source: 2026-06-26-Lilian Weng-A super long overdue (3+ years) post on.md). This is the first source assigned here that engages the Kaplan/Chinchilla curves directly rather than the surrounding economics.
 
 A related distinction from the lecture is **verifiable vs. fuzzy progress**: domains where progress can be cleanly measured (e.g., math, code) scale differently and more reliably than "fuzzy" domains where the reward signal is ambiguous (source: 2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md). This connects directly to the rise of [[reinforcement-learning-for-llms]] and [[reasoning-models]], where verifiable rewards are what make further scaling tractable.
 
@@ -49,7 +51,7 @@ The frontier of scaling has shifted. Where 2020-2023 scaling laws were about pre
 
 - The CS153 claim that **"compute isn't a commodity yet"** is explicitly time-stamped ("yet") and is a moving target. As of 2026-04-04 the lecture argues compute remains scarce and differentiated (source: 2026-04-04-Anjney Midha-Stanford  @CS153Systems, Week 1 (Full Le.md); whether that still holds depends on chip supply and CapEx trends that change quarter to quarter. Treat the scarcity conclusion as a snapshot, not a permanent law.
 - Specific model references age fast: the August 2025 Ultra-Scale framing of "GPT-5 / DeepSeek R1 / Llama" as the targets to replicate (source: 2025-08-03-clem 🤗-Every tech company can and should train.md) is anchored to mid-2025 frontier releases; the relevant frontier models will have moved on. See [[frontier-models]] and [[open-models]] for current releases.
-- None of these five sources state the **Chinchilla** compute-optimal token-to-parameter ratio or the original Kaplan scaling exponents directly — those classic results are referenced by the page scope but not documented in the assigned bookmarks. Claims about specific scaling exponents would need a primary source and should be marked as needing verification until one is added.
+- Lilian Weng's post addresses the **Kaplan vs. Chinchilla** disagreement directly (source: 2026-06-26-Lilian Weng-A super long overdue (3+ years) post on.md), but the bookmark does not quote the specific compute-optimal token-to-parameter ratio or the original Kaplan scaling exponents. Claims about specific numerical exponents still need a primary source and should be marked as needing verification until the underlying post is captured.
 
 ## Related pages
 

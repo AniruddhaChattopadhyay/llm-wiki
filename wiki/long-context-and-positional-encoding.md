@@ -3,9 +3,9 @@
 
 **Summary**: How models handle long inputs — from positional-encoding tricks (RoPE, NTK-Aware Interpolation, position interpolation) that extend context windows without retraining, to the discovery that long context degrades quality ("Context Rot"), to the 2026 shift toward treating long context as an external environment via Recursive Language Models rather than stuffing tokens into one prompt.
 
-**Sources**: 2024-04-22-Rohan Paul-Brilliant idea in this paper - LongEmbe.md, 2025-07-15-Chroma-Introducing our latest technical report.md, 2025-10-24-Harveen Singh Chadha-Yes, even with long articles kimi is ext.md, 2026-01-12-Mohammed Alshehri-My implementation of the Recursive Langu.md, 2026-04-18-Sam Hogan-RLMs pretty much solved context btw.md
+**Sources**: 2024-04-22-Rohan Paul-Brilliant idea in this paper - LongEmbe.md, 2025-07-15-Chroma-Introducing our latest technical report.md, 2025-10-24-Harveen Singh Chadha-Yes, even with long articles kimi is ext.md, 2026-01-12-Mohammed Alshehri-My implementation of the Recursive Langu.md, 2026-04-18-Sam Hogan-RLMs pretty much solved context btw.md, 2026-06-22-sumit-this was very nice.md, 2026-06-22-sumit-Arcee’s blog section is crazy good man.md
 
-**Last updated**: 2026-06-06
+**Last updated**: 2026-06-15
 
 ---
 
@@ -27,6 +27,8 @@ The most important finding for the broader field is that **Rotary Position Embed
 - **SelfExtend** — extends context at inference time by grouping/remapping positions, no retraining needed.
 
 Both are designed specifically for RoPE and significantly improve performance across extended contexts (source: 2024-04-22-Rohan Paul-Brilliant idea in this paper - LongEmbe.md). RoPE is now the default positional scheme in most frontier open models; for how it sits inside the attention computation see [[attention-mechanisms]] and [[transformers-architecture]].
+
+A concrete 2026 case study of this kind of window extension is Arcee AI's writeup (by @chargoddard) on **extending their AFM-4.5B model to 64k context length** — a worked account of taking a base model well past its original window, from a blog praised as excellent (sources: 2026-06-22-sumit-this was very nice.md; 2026-06-22-sumit-Arcee’s blog section is crazy good man.md). It sits alongside the [[open-models]] context and shows the positional-encoding-extension playbook is still applied work at the frontier, not just a 2024 idea.
 
 ## "Context Rot": longer context is not free (2025)
 

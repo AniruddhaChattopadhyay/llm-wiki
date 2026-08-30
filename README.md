@@ -86,6 +86,8 @@ See [`wiki/index.md`](wiki/index.md) for the full table of contents with one-lin
 
 The bookmarks in `x-bookmarks/` are the immutable source of truth. They were read and synthesized into the `wiki/` pages by [Claude Code](https://claude.com/claude-code) in a multi-agent pass (tag every bookmark against the concept taxonomy → one synthesis agent per page). New bookmarks can be added incrementally: the tweet `id:` in each file is diffed against `wiki/ingest-manifest.tsv` to find what's new. See `CLAUDE.md` for the full maintenance workflow.
 
+To pull new bookmarks from X, use `scripts/fetch_x_bookmarks.py` (login once, then `fetch` whenever you want a top-up). See `scripts/README.md`. Then ask Claude to ingest.
+
 ## A note on sources
 
 These are personal bookmarks — pointers to other people's tweets, blog posts, papers, and tools. Each `x-bookmarks/*.md` file links back to the original X post. All credit for the underlying ideas belongs to the original authors; the wiki pages are summaries and synthesis for personal reference.

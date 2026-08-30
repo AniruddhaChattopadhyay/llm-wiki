@@ -2,6 +2,14 @@
 .DS_Store
 *.swp
 
+# Local Python env for bookmark fetcher
+.venv/
+
+# X session (cookies / Chrome profile) — never commit
+.x-cookies.json
+.x-session.json
+.x-browser-profile/
+
 # Claude Code / tooling session data (not part of the wiki)
 .claude/
 .claudian/

@@ -3,9 +3,9 @@
 
 **Summary**: Parameter-efficient tuning (PEFT) adapts large pretrained models by training a small number of extra or low-rank parameters instead of all weights. This page covers LoRA, QLoRA, DoRA, adapters, the "LoRA Without Regret" finding that LoRA can match full fine-tuning, and how PEFT intersects with RL and evolutionary methods.
 
-**Sources**: 2024-06-05-Hamel Husain-..md, 2025-03-09-Abheesht Sharma-I’ll be mentoring for a Keras project fo.md, 2025-09-01-Lior Alexander-The best fine-tuning guide you'll find o.md, 2025-09-29-himanshu-&gt; Claude Sonnet 4.5.md, 2025-10-06-Sergio Paniego-A few days ago, @thinkymachines released.md, 2025-10-10-Ben Burtenshaw-deepmind just dropped a handy little col.md, 2025-10-24-Vivek-winter arc #8 (8hrs).md, 2025-10-27-Xin Qiu-Our recent ES fine-tuning paper (https.md, 2025-11-07-Yacine Mahdid-hey yo folks if you liked the evolutiona.md, 2025-11-09-kalomaze-RL LEARNING WITH LORA A DIVERSE DEEP DI.md, 2025-11-17-merve-officially written 28 pages over two wee.md
+**Sources**: 2024-06-05-Hamel Husain-..md, 2025-03-09-Abheesht Sharma-I’ll be mentoring for a Keras project fo.md, 2025-09-01-Lior Alexander-The best fine-tuning guide you'll find o.md, 2025-09-29-himanshu-&gt; Claude Sonnet 4.5.md, 2025-10-06-Sergio Paniego-A few days ago, @thinkymachines released.md, 2025-10-10-Ben Burtenshaw-deepmind just dropped a handy little col.md, 2025-10-24-Vivek-winter arc #8 (8hrs).md, 2025-10-27-Xin Qiu-Our recent ES fine-tuning paper (https.md, 2025-11-07-Yacine Mahdid-hey yo folks if you liked the evolutiona.md, 2025-11-09-kalomaze-RL LEARNING WITH LORA A DIVERSE DEEP DI.md, 2025-11-17-merve-officially written 28 pages over two wee.md, 2026-08-10-Leonie-The @liquidai  cookbook is such an underrated developer resource.md
 
-**Last updated**: 2026-06-06
+**Last updated**: 2026-08-30
 
 ---
 
@@ -46,7 +46,7 @@ Not all efficient fine-tuning is gradient-based LoRA. An evolutionary-strategy (
 
 ## Tooling and ecosystem
 
-- **TRL** (Hugging Face) -- used for the "LoRA Without Regret" reproduction; supports LoRA-based SFT and RL post-training (source: 2025-10-06-Sergio Paniego-A few days ago, @thinkymachines released.md).
+- **TRL** (Hugging Face) -- used for the "LoRA Without Regret" reproduction; supports LoRA-based SFT and RL post-training (source: 2025-10-06-Sergio Paniego-A few days ago, @thinkymachines released.md). The Liquid AI cookbook uses Unsloth or TRL to fine-tune LFMs (CPT/SFT/DPO/GRPO); the full recipe sits on [[fine-tuning]] (source: 2026-08-10-Leonie-The @liquidai  cookbook is such an underrated developer resource.md).
 - **KerasHub** -- houses implementations of text, vision, speech, and multimodal models that run unchanged across JAX, TF, and Torch backends, and lists adding the latest PEFT methods as a contribution area (source: 2025-03-09-Abheesht Sharma-I’ll be mentoring for a Keras project fo.md). See [[multimodal-and-vision]], [[open-source-projects]].
 - **transformers.js** -- target for deploying a QLoRA-fine-tuned Gemma 3 270M model in the browser (source: 2025-10-10-Ben Burtenshaw-deepmind just dropped a handy little col.md).
 - **bitsandbytes (bnb)** -- the quantization backend associated with QLoRA workflows (source: 2025-11-17-merve-officially written 28 pages over two wee.md).

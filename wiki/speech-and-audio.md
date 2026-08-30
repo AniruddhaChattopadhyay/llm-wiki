@@ -3,9 +3,9 @@
 
 **Summary**: Practitioner notes on speech and audio ML from the bookmarks — automatic speech recognition (Whisper and friends), text-to-speech synthesis (Kokoro, Hinglish, production TTS), speaker diarization, accent classification, and the shift toward running these models locally (browser/WebGPU, CPU/llama.cpp).
 
-**Sources**: 2024-03-02-Harry Coultas Blum-Speaker diarization with synthetic data.md, 2025-05-31-Ashwin Sankar-🚨 I'm releasing Notebook 0 a week earli.md, 2025-08-30-konstantinpaulus-WebGPU inference might be the most under.md, 2026-01-31-Pau Labarta Bajo-3) Audio transcription CLI.md, 2026-03-15-Kartik-Wrote about how I built a text-to-speech.md, 2026-03-17-Taarush Grover-Human accuracy on accent classification.md, 2026-05-12-harrrshall-I built an open-source Hinglish TTS that.md
+**Sources**: 2024-03-02-Harry Coultas Blum-Speaker diarization with synthetic data.md, 2025-05-31-Ashwin Sankar-🚨 I'm releasing Notebook 0 a week earli.md, 2025-08-30-konstantinpaulus-WebGPU inference might be the most under.md, 2026-01-31-Pau Labarta Bajo-3) Audio transcription CLI.md, 2026-03-15-Kartik-Wrote about how I built a text-to-speech.md, 2026-03-17-Taarush Grover-Human accuracy on accent classification.md, 2026-05-12-harrrshall-I built an open-source Hinglish TTS that.md, 2026-06-23-Dhilip Subramanian-I've dictated almost everything for 6 mo.md
 
-**Last updated**: 2026-06-06
+**Last updated**: 2026-06-15
 
 ---
 
@@ -44,6 +44,7 @@ A clear 2025-2026 trend in these bookmarks is **pushing speech models onto the u
 
 - **Browser / WebGPU (2025):** konstantinpaulus (@konstipaulus) generated an entire audiobook *in the browser* on an **M1 MacBook Pro**, using **Kokoro 82M** for TTS and **Whisper Base** for transcription/captions, calling **WebGPU inference "the most underrated tech in AI"** and noting it runs fast enough that users won't realize it's happening locally (source: 2025-08-30-konstantinpaulus-WebGPU inference might be the most under.md). Kokoro 82M is a notably small, high-quality TTS model that makes this in-browser approach viable.
 - **CPU / llama.cpp CLI (2026):** the LFM2-Audio-1.5B + llama.cpp transcription CLI does the equivalent for ASR on the command line, locally and in real time (source: 2026-01-31-Pau Labarta Bajo-3) Audio transcription CLI.md).
+- **Local dictation / voice input (2026):** a real usage signal for on-device speech-to-text — after 6 months on the paid cloud tool Wispr Flow (44,414 words, 161 wpm, top 0.1% of users), Dhilip Subramanian switched to **FluidVoice**: open-source, runs locally on a Mac, corrects as you speak with no API key, and handles slang well — and cancelled his paid plan (source: 2026-06-23-Dhilip Subramanian-I've dictated almost everything for 6 mo.md). The pattern mirrors the browser/CLI cases above: a local open model displacing a paid cloud service for everyday transcription. See the [[open-models]] local-inference theme.
 
 Both point the same direction — small audio models (82M-1.5B) plus efficient runtimes (WebGPU, llama.cpp) make private, zero-marginal-cost, offline speech processing practical. This intersects strongly with [[inference-optimization]], [[quantization]], and the [[open-models]] movement. For someone building a TTS product, the konstantinpaulus browser approach and Kartik's server approach (source: 2026-03-15-Kartik-Wrote about how I built a text-to-speech.md) represent two opposite deployment philosophies — push compute to the client vs. centralize and cache on the server — and the right choice depends on latency, privacy, and cost tradeoffs rather than model quality.
 

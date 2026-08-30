@@ -71,6 +71,8 @@
     
 
 - **To ingest new bookmarks**: (1) diff ids to get the new set; (2) read those files and fold them into existing concept pages, or create a new concept page when a cluster warrants it; (3) follow the page format and citation rules below, flagging contradictions and outdated claims across the date range; (4) append the new ids to `wiki/ingest-manifest.tsv`, update `wiki/index.md`, and append a `wiki/log.md` entry. For a large batch, a multi-agent workflow (tag every bookmark against the concept taxonomy, then one synthesis agent per page) is efficient; for a handful, ingest directly.
+
+- New bookmark files are pulled from X with `scripts/fetch_x_bookmarks.py` (see `scripts/README.md`). Do not invent or rewrite files in `x-bookmarks/`.
     
 
 - ## Page format
